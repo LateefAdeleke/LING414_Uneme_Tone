@@ -1,9 +1,7 @@
 # Does Lexical Tone Leave an Acoustic Trace?
 
 **Hierarchical Modeling of Grammatical H-Tone Overwriting in Uneme**  
-Lateef Adeleke · LING 414, Statistical Methods in Linguistics · University of Rochester · Fall 2026
-
-[Final paper](paper/paper.pdf) · [Script audit](docs/script_audit.csv) · [Code and AI disclosure](docs/LLM_CODE.md) · 
+Lateef Adeleke · LING 414, Statistical Methods in Linguistics · University of Rochester · Fall 2026 
 
 This project asks whether vowels with lexical H and L origins differ in mean fundamental frequency (F0) when a modifier assigns grammatical H, and whether that difference varies between first and second syllables. The primary analysis uses 220 vowels from 125 word tokens and 15 lexical items produced by one speaker (GAB). The outcome is the mean F0 over the central 20–80% of each vowel, converted to semitones relative to 1 Hz.
 
