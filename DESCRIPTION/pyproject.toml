@@ -1,0 +1,38 @@
+# LING 414 research scripts, Python 3.12. Use one group per environment.
+# Native Praat and R are separate dependencies. See README.md.
+[dependency-groups]
+plots = [
+    "numpy==2.5.5",
+    "matplotlib==3.10.8"
+]
+bayesian = [
+    "numpyro==0.19.0",
+    "jax==0.6.2",
+    "jaxlib==0.6.2",
+    "arviz==0.21.0",
+    "numpy==2.2.6",
+    "scipy==1.15.3",
+    "matplotlib==3.10.8",
+    "pandas==2.3.0",
+    "xarray==2025.6.1",
+    "ml_dtypes==0.5.3",
+    "xarray-einstats==0.9.1"
+]
+acoustic = [
+    "cffi==2.1.1",
+    "contourpy==1.4.0",
+    "cycler==0.12.1",
+    "fonttools==4.69.1",
+    "kiwisolver==1.5.1",
+    "matplotlib==3.10.8",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "pandas==3.0.1",
+    "pillow==13.0.0",
+    "praat-parselmouth==0.4.7",
+    "pycparser==3.12",
+    "pyparsing==3.3.3",
+    "python-dateutil==4.0.0",
+    "soundfile==0.13.1",
+    "tzdata==2026.6"
+]
