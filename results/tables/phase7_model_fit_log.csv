@@ -1,0 +1,41 @@
+"model","n","formula","converged","singular","retried","AIC","logLik","warnings","error","selected"
+"GAB_baseline",220,"central_ST ~ origin * position + modifier_type",TRUE,FALSE,FALSE,919.233380680459,-451.61669034023,"","",NA
+"GAB_lexical",220,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id)",TRUE,FALSE,FALSE,922.739435806251,-452.369717903125,"","",NA
+"GAB_structure0",220,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id) + (1 | recording_id)",TRUE,TRUE,FALSE,893.062038612444,-435.531019306222,"","",NA
+"GAB_structure1",220,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,891.062038612444,-435.531019306222,"","",TRUE
+"All_C_baseline",265,"central_ST ~ origin * position + modifier_type + speaker_id",TRUE,FALSE,FALSE,1088.42037857803,-533.210189289016,"","",NA
+"All_C_lexical",265,"central_ST ~ origin * position + modifier_type + speaker_id +     (1 | lexical_item_id)",TRUE,FALSE,FALSE,1091.06742979845,-533.533714899227,"","",NA
+"All_C_structure0",265,"central_ST ~ origin * position + modifier_type + speaker_id +     (1 | lexical_item_id) + (1 | word_token_id) + (1 | recording_id)",TRUE,TRUE,FALSE,1061.18585435162,-516.592927175809,"","",NA
+"All_C_structure1",265,"central_ST ~ origin * position + modifier_type + speaker_id +     (1 | word_token_id) + (1 | recording_id)",TRUE,TRUE,FALSE,1059.18585435162,-516.59292717581,"","",NA
+"All_C_structure2",265,"central_ST ~ origin * position + modifier_type + speaker_id +     (1 | word_token_id)",TRUE,FALSE,FALSE,1057.18585435162,-516.592927175809,"","",TRUE
+"All_B_baseline",320,"central_ST ~ origin * position + modifier_type + speaker_id",TRUE,FALSE,FALSE,1307.29063452935,-640.645317264676,"","",NA
+"All_B_lexical",320,"central_ST ~ origin * position + modifier_type + speaker_id +     (1 | lexical_item_id)",TRUE,FALSE,FALSE,1306.05135871587,-639.025679357935,"","",NA
+"All_B_structure0",320,"central_ST ~ origin * position + modifier_type + speaker_id +     (1 | lexical_item_id) + (1 | word_token_id) + (1 | recording_id)",TRUE,TRUE,FALSE,1253.18826978163,-610.594134890816,"","",NA
+"All_B_structure1",320,"central_ST ~ origin * position + modifier_type + speaker_id +     (1 | lexical_item_id) + (1 | word_token_id)",TRUE,FALSE,FALSE,1251.18826978163,-610.594134890816,"","",TRUE
+"LOLO_agwa_dog",199,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,821.219987519455,-400.609993759727,"","",NA
+"LOLO_amɛ_water",203,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,833.802183804837,-406.901091902419,"","",NA
+"LOLO_ekworho_women",210,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,TRUE,FALSE,856.805521398054,-418.402760699027,"","",NA
+"LOLO_ekɛ_sand",211,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,859.983151602614,-419.991575801307,"","",NA
+"LOLO_emɔ_children",200,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,734.330512494712,-357.165256247356,"","",NA
+"LOLO_eranmi_meat",199,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,812.242716465917,-396.121358232958,"","",NA
+"LOLO_erɔ_knife",202,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,831.054691938657,-405.527345969329,"","",NA
+"LOLO_evbori_person",219,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,886.43684179059,-433.218420895295,"","",NA
+"LOLO_ikworho_women",218,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,883.504706966528,-431.752353483264,"","",NA
+"LOLO_obɔ_hand",203,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,833.313274764826,-406.656637382413,"","",NA
+"LOLO_owa_house",197,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,746.530307845064,-363.265153922532,"","",NA
+"LOLO_urhomi_head",194,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,801.347192873233,-390.673596436616,"","",NA
+"LOLO_ɔkworho_woman",210,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,858.943301823116,-419.471650911558,"","",NA
+"LOLO_ɔmɔ_child",206,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,843.996251845739,-411.998125922869,"","",NA
+"LOLO_ɔmɔrhe_man",209,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,TRUE,FALSE,850.345822976624,-415.172911488312,"","",NA
+"minority_pair_S1_evbori_person+erɔ_knife",201,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,826.567127189655,-403.283563594827,"","",NA
+"minority_pair_S1_evbori_person+amɛ_water",202,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,TRUE,FALSE,829.075098100229,-404.537549050115,"Model failed to converge with 1 negative eigenvalue: -5.6e-01","",NA
+"minority_pair_S1_evbori_person+ekɛ_sand",210,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,855.411961846631,-417.705980923316,"","",NA
+"minority_pair_S1_erɔ_knife+amɛ_water",185,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,772.308696640364,-376.154348320182,"","",NA
+"minority_pair_S1_erɔ_knife+ekɛ_sand",193,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,799.249024082593,-389.624512041296,"","",NA
+"minority_pair_S1_amɛ_water+ekɛ_sand",194,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,802.112851497294,-391.056425748647,"","",NA
+"minority_pair_S2_ekworho_women+ɔkworho_woman",200,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,TRUE,FALSE,822.643607263961,-401.321803631981,"","",NA
+"minority_pair_S2_ekworho_women+ikworho_women",208,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,TRUE,FALSE,849.159362066224,-414.579681033112,"","",NA
+"minority_pair_S2_ɔkworho_woman+ikworho_women",208,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,851.431180927741,-415.71559046387,"","",NA
+"GAB_full_coverage",198,"central_ST ~ origin * position + modifier_type + (1 | lexical_item_id) +     (1 | word_token_id)",TRUE,FALSE,FALSE,744.277481409848,-362.138740704924,"","",NA
+"All_C_full_coverage",240,"central_ST ~ origin * position + modifier_type + speaker_id +     (1 | word_token_id)",TRUE,FALSE,FALSE,895.030966435901,-435.51548321795,"","",NA
+"All_B_full_coverage",274,"central_ST ~ origin * position + modifier_type + speaker_id +     (1 | lexical_item_id) + (1 | word_token_id)",TRUE,FALSE,FALSE,1017.02840971438,-493.514204857188,"","",NA

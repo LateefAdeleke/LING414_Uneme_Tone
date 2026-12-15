@@ -1,0 +1,4 @@
+"analysis","model","n","sigma","residual_mean","residual_sd","max_abs_std_residual","n_abs_std_residual_gt3","singular","converged"
+"GAB","GAB_structure1",220,1.24735046073645,-2.15746014951188e-14,0.955494410065155,6.37777262221983,4,FALSE,TRUE
+"All_C","All_C_structure2",265,1.22806542133837,1.46344955345444e-13,0.925886757770271,6.59819233173993,4,FALSE,TRUE
+"All_B","All_B_structure1",320,1.10935247425444,5.37347943918576e-14,0.823480361736222,6.89645988408378,4,FALSE,TRUE

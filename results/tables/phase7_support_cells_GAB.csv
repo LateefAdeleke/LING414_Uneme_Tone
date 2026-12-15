@@ -1,0 +1,17 @@
+"origin","position","modifier_type","speaker_id","Freq"
+"H","S1","adjective","GAB",18
+"L","S1","adjective","GAB",5
+"H","S2","adjective","GAB",2
+"L","S2","adjective","GAB",22
+"H","S1","demonstrative","GAB",27
+"L","S1","demonstrative","GAB",7
+"H","S2","demonstrative","GAB",4
+"L","S2","demonstrative","GAB",31
+"H","S1","possessive","GAB",34
+"L","S1","possessive","GAB",10
+"H","S2","possessive","GAB",4
+"L","S2","possessive","GAB",39
+"H","S1","quantifier_many","GAB",5
+"L","S1","quantifier_many","GAB",3
+"H","S2","quantifier_many","GAB",1
+"L","S2","quantifier_many","GAB",8

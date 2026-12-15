@@ -1,0 +1,13 @@
+﻿scope,item_adjustment,base_rank,with_origin,with_origin_and_interaction,speakers,items,tokens,vowels
+GAB_C,lexical_item_id,19,20,21,1,15,125,220
+GAB_C,lexical_item_id+tbu_normalized,32,32,32,1,15,125,220
+GAB_C,speaker_id+lexical_item_id+tbu_normalized,32,32,32,1,15,125,220
+C,lexical_item_id,44,45,46,3,38,170,265
+C,lexical_item_id+tbu_normalized,57,57,57,3,38,170,265
+C,speaker_id+lexical_item_id+tbu_normalized,60,60,60,3,38,170,265
+B,lexical_item_id,48,49,50,3,42,187,320
+B,lexical_item_id+tbu_normalized,80,80,80,3,42,187,320
+B,speaker_id+lexical_item_id+tbu_normalized,91,91,91,3,42,187,320
+applied_S12,lexical_item_id,49,50,51,3,43,190,381
+applied_S12,lexical_item_id+tbu_normalized,91,91,91,3,43,190,381
+applied_S12,speaker_id+lexical_item_id+tbu_normalized,105,105,105,3,43,190,381

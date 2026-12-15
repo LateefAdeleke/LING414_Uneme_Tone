@@ -1,0 +1,1612 @@
+scope,test,status,speakers,items,tokens,vowels,H_vowels,L_vowels,stratum
+master,inventory,Directly supported by comparable observations,3,49,302,725,280,445,all
+master,A/E mixed token,Weakly supported / highly confounded,3,43,249,613,280,333,all
+master,A/E mixed item,Weakly supported / highly confounded,3,43,251,618,280,338,all
+master,A/E within speaker item position variation,Weakly supported / highly confounded,1,2,5,5,3,2,all
+master,item,Weakly supported / highly confounded,3,1,25,50,25,25,owa_house
+master,item,Weakly supported / highly confounded,2,1,16,48,16,32,ɔmɔrhe_man
+master,item,Weakly supported / highly confounded,1,1,5,10,5,5,erha_tree
+master,item,Weakly supported / highly confounded,3,1,28,84,28,56,urhomi_head
+master,item,Weakly supported / highly confounded,3,1,18,36,17,19,ɔmɔ_child
+master,item,Weakly supported / highly confounded,1,1,6,18,12,6,ikpigo_money
+master,item,Weakly supported / highly confounded,1,1,2,4,2,2,imɔ_children
+master,item,Weakly supported / highly confounded,1,1,2,4,2,2,eto_hair
+master,item,Weakly supported / highly confounded,1,1,2,4,2,2,irhue_noses
+master,item,Weakly supported / highly confounded,1,1,2,4,2,2,agba_jaw
+master,item,Weakly supported / highly confounded,1,1,2,5,2,3,uhuɔn_navel
+master,item,Weakly supported / highly confounded,2,1,19,38,19,19,obɔ_hand
+master,item,Weakly supported / highly confounded,1,1,2,6,2,4,ɛrhɛri_penis
+master,item,Weakly supported / highly confounded,1,1,2,6,2,4,ikpaki_thigh
+master,item,Weakly supported / highly confounded,1,1,1,2,1,1,egbe_body
+master,item,Weakly supported / highly confounded,1,1,2,6,1,5,orhɔmi_soup
+master,item,Weakly supported / highly confounded,1,1,2,6,4,2,uduʃi_palmwine
+master,item,Weakly supported / highly confounded,1,1,2,6,2,4,irino_root
+master,item,Weakly supported / highly confounded,1,1,2,4,2,2,erhan_stick
+master,item,Weakly supported / highly confounded,1,1,2,4,2,2,ukpo_cloth
+master,item,Weakly supported / highly confounded,1,1,2,6,2,4,udegbe_town
+master,item,Weakly supported / highly confounded,1,1,2,4,2,2,odɛ_road
+master,item,Weakly supported / highly confounded,1,1,2,6,4,2,ukato_farm
+master,item,Weakly supported / highly confounded,1,1,1,3,1,2,erhurun_mountain
+master,item,Weakly supported / highly confounded,1,1,3,6,3,3,ogo_day
+master,item,Not identifiable with current data,1,1,2,6,0,6,urhoro_word
+master,item,Weakly supported / highly confounded,1,1,2,4,2,2,ɛvbe_goat
+master,item,Weakly supported / highly confounded,2,1,18,36,18,18,agwa_dog
+master,item,Weakly supported / highly confounded,1,1,3,9,6,3,ɔhɔhɔ_chicken
+master,item,Weakly supported / highly confounded,1,1,2,7,2,5,ukhuahin_horn
+master,item,Not identifiable with current data,1,1,2,6,0,6,arhumu_tail
+master,item,Weakly supported / highly confounded,1,1,2,4,2,2,erha_father
+master,item,Weakly supported / highly confounded,1,1,3,6,3,3,iyo_mother
+master,item,Weakly supported / highly confounded,1,1,1,2,1,1,abɔ_arm
+master,item,Weakly supported / highly confounded,1,1,1,3,1,2,erumu_bush
+master,item,Weakly supported / highly confounded,1,1,1,3,1,2,oromu_orange
+master,item,Not identifiable with current data,1,1,1,3,0,3,evbori_person
+master,item,Weakly supported / highly confounded,1,1,10,30,20,10,ɔkworho_woman
+master,item,Weakly supported / highly confounded,1,1,7,21,14,7,ekworho_women
+master,item,Weakly supported / highly confounded,1,1,1,3,2,1,ikworho_women
+master,item,Weakly supported / highly confounded,1,1,12,24,12,12,emɔ_children
+master,item,Weakly supported / highly confounded,1,1,3,9,3,6,ɛlaa_cow
+master,item,Weakly supported / highly confounded,1,1,5,10,5,5,ɛla_cow
+master,item,Weakly supported / highly confounded,1,1,7,14,7,7,ɛla_cows
+master,item,Weakly supported / highly confounded,1,1,2,6,2,4,ɛlaa_cows
+master,item,Not identifiable with current data,1,1,18,36,0,36,erɔ_knife
+master,item,Not identifiable with current data,1,1,16,32,0,32,amɛ_water
+master,item,Weakly supported / highly confounded,1,1,19,57,19,38,eranmi_meat
+master,item,Not identifiable with current data,1,1,12,24,0,24,ekɛ_sand
+master,D family,Supported only under restrictive assumptions,2,46,265,265,194,71,s1
+master,D exact cell,Supported only under restrictive assumptions,1,29,30,30,26,4,s1|AG|cit
+master,D exact cell,Supported only under restrictive assumptions,1,5,5,5,4,1,s1|AG|your
+master,D exact cell,Supported only under restrictive assumptions,1,7,7,7,6,1,s1|AG|this
+master,D exact cell,Supported only under restrictive assumptions,1,2,2,2,1,1,s1|AG|cow
+master,D exact cell,Supported only under restrictive assumptions,1,14,29,29,22,7,s1|GAB|my
+master,D exact cell,Supported only under restrictive assumptions,1,14,23,23,16,7,s1|GAB|his
+master,D exact cell,Supported only under restrictive assumptions,1,13,21,21,15,6,s1|GAB|big
+master,D exact cell,Supported only under restrictive assumptions,1,15,37,37,24,13,s1|GAB|the
+master,D exact cell,Supported only under restrictive assumptions,1,11,11,11,7,4,s1|GAB|cit
+master,D exact cell,Supported only under restrictive assumptions,1,11,11,11,7,4,s1|GAB|one
+master,D exact cell,Supported only under restrictive assumptions,1,10,10,10,6,4,s1|GAB|two
+master,D exact cell,Supported only under restrictive assumptions,1,11,11,11,7,4,s1|GAB|many
+master,D exact cell,Supported only under restrictive assumptions,1,10,10,10,7,3,s1|GAB|this
+master,D exact cell,Supported only under restrictive assumptions,1,10,10,10,7,3,s1|GAB|that
+master,D exact cell,Supported only under restrictive assumptions,1,10,13,13,10,3,s1|GAB|these
+master,D exact cell,Supported only under restrictive assumptions,1,11,11,11,7,4,s1|GAB|those
+master,D exact,Supported only under restrictive assumptions,2,44,241,241,172,69,s1
+master,D recording,Supported only under restrictive assumptions,2,41,161,161,102,59,s1
+master,D other tones,Supported only under restrictive assumptions,2,37,163,163,109,54,s1
+master,D recording and other tones,Supported only under restrictive assumptions,2,19,47,47,22,25,s1
+master,D full match,Not identifiable with current data,0,0,0,0,0,0,s1
+master,D family,Supported only under restrictive assumptions,3,48,280,281,48,233,s2
+master,D exact cell,Supported only under restrictive assumptions,1,3,3,3,1,2,s2|C_0|my
+master,D exact cell,Supported only under restrictive assumptions,1,3,7,7,4,3,s2|C_0|your
+master,D exact cell,Supported only under restrictive assumptions,1,4,5,5,1,4,s2|C_0|her
+master,D exact cell,Supported only under restrictive assumptions,1,29,30,30,3,27,s2|AG|cit
+master,D exact cell,Supported only under restrictive assumptions,1,8,10,10,2,8,s2|AG|my
+master,D exact cell,Supported only under restrictive assumptions,1,5,5,5,1,4,s2|AG|your
+master,D exact cell,Supported only under restrictive assumptions,1,7,7,7,1,6,s2|AG|this
+master,D exact cell,Supported only under restrictive assumptions,1,14,29,29,3,26,s2|GAB|my
+master,D exact cell,Supported only under restrictive assumptions,1,14,23,24,4,20,s2|GAB|his
+master,D exact cell,Supported only under restrictive assumptions,1,13,21,21,3,18,s2|GAB|big
+master,D exact cell,Supported only under restrictive assumptions,1,14,36,36,8,28,s2|GAB|the
+master,D exact cell,Supported only under restrictive assumptions,1,11,11,11,2,9,s2|GAB|cit
+master,D exact cell,Supported only under restrictive assumptions,1,11,11,11,2,9,s2|GAB|one
+master,D exact cell,Supported only under restrictive assumptions,1,10,10,10,2,8,s2|GAB|two
+master,D exact cell,Supported only under restrictive assumptions,1,11,11,11,2,9,s2|GAB|many
+master,D exact cell,Supported only under restrictive assumptions,1,10,10,10,2,8,s2|GAB|this
+master,D exact cell,Supported only under restrictive assumptions,1,10,10,10,2,8,s2|GAB|that
+master,D exact cell,Supported only under restrictive assumptions,1,10,13,13,2,11,s2|GAB|these
+master,D exact cell,Supported only under restrictive assumptions,1,11,11,11,2,9,s2|GAB|those
+master,D exact cell,Supported only under restrictive assumptions,1,3,5,5,1,4,s2|GAB|fat
+master,D exact,Supported only under restrictive assumptions,3,47,268,269,48,221,s2
+master,D recording,Supported only under restrictive assumptions,3,41,130,131,40,91,s2
+master,D other tones,Supported only under restrictive assumptions,3,24,136,136,42,94,s2
+master,D recording and other tones,Supported only under restrictive assumptions,3,16,37,37,17,20,s2
+master,D full match,Not identifiable with current data,0,0,0,0,0,0,s2
+master,F S2-H,Directly supported by comparable observations,3,11,48,48,48,0,all
+master,F outside woman/women,Weakly supported / highly confounded,3,8,30,30,30,0,all
+master,F S2-H,Directly supported by comparable observations,1,7,35,35,35,0,GAB
+master,F outside woman/women,Weakly supported / highly confounded,1,4,17,17,17,0,GAB
+master,F S2-H,Directly supported by comparable observations,1,3,7,7,7,0,AG
+master,F outside woman/women,Weakly supported / highly confounded,1,3,7,7,7,0,AG
+master,F S2-H,Directly supported by comparable observations,1,1,6,6,6,0,C_0
+master,F outside woman/women,Weakly supported / highly confounded,1,1,6,6,6,0,C_0
+master,D family,Supported only under restrictive assumptions,1,4,4,4,1,3,s3
+master,D exact cell,Supported only under restrictive assumptions,1,4,4,4,1,3,s3|AG|this
+master,D exact,Supported only under restrictive assumptions,1,4,4,4,1,3,s3
+master,D recording,Supported only under restrictive assumptions,1,3,3,3,1,2,s3
+master,D other tones,Not identifiable with current data,0,0,0,0,0,0,s3
+master,D recording and other tones,Not identifiable with current data,0,0,0,0,0,0,s3
+master,D full match,Not identifiable with current data,0,0,0,0,0,0,s3
+master,D family,Not identifiable with current data,0,0,0,0,0,0,s4
+master,D exact,Not identifiable with current data,0,0,0,0,0,0,s4
+master,D recording,Not identifiable with current data,0,0,0,0,0,0,s4
+master,D other tones,Not identifiable with current data,0,0,0,0,0,0,s4
+master,D recording and other tones,Not identifiable with current data,0,0,0,0,0,0,s4
+master,D full match,Not identifiable with current data,0,0,0,0,0,0,s4
+applied,inventory,Directly supported by comparable observations,3,43,190,460,180,280,all
+applied,A/E mixed token,Weakly supported / highly confounded,3,37,159,395,180,215,all
+applied,A/E mixed item,Weakly supported / highly confounded,3,37,159,395,180,215,all
+applied,A/E within speaker item position variation,Not identifiable with current data,0,0,0,0,0,0,all
+applied,item,Weakly supported / highly confounded,3,1,15,30,15,15,owa_house
+applied,item,Weakly supported / highly confounded,2,1,14,42,14,28,ɔmɔrhe_man
+applied,item,Weakly supported / highly confounded,1,1,5,10,5,5,erha_tree
+applied,item,Weakly supported / highly confounded,3,1,21,63,21,42,urhomi_head
+applied,item,Weakly supported / highly confounded,3,1,14,28,14,14,ɔmɔ_child
+applied,item,Weakly supported / highly confounded,1,1,6,18,12,6,ikpigo_money
+applied,item,Weakly supported / highly confounded,1,1,2,4,2,2,imɔ_children
+applied,item,Weakly supported / highly confounded,1,1,1,2,1,1,eto_hair
+applied,item,Weakly supported / highly confounded,1,1,1,2,1,1,irhue_noses
+applied,item,Weakly supported / highly confounded,1,1,1,2,1,1,agba_jaw
+applied,item,Weakly supported / highly confounded,1,1,1,2,1,1,uhuɔn_navel
+applied,item,Weakly supported / highly confounded,1,1,1,2,1,1,abɔ_arm
+applied,item,Weakly supported / highly confounded,1,1,1,3,1,2,ɛrhɛri_penis
+applied,item,Weakly supported / highly confounded,1,1,1,3,1,2,ikpaki_thigh
+applied,item,Weakly supported / highly confounded,1,1,1,2,1,1,erha_father
+applied,item,Weakly supported / highly confounded,1,1,2,4,2,2,iyo_mother
+applied,item,Weakly supported / highly confounded,1,1,1,2,1,1,ukpo_cloth
+applied,item,Weakly supported / highly confounded,1,1,1,3,1,2,udegbe_town
+applied,item,Weakly supported / highly confounded,1,1,1,2,1,1,odɛ_road
+applied,item,Weakly supported / highly confounded,1,1,1,3,1,2,erumu_bush
+applied,item,Weakly supported / highly confounded,1,1,1,2,1,1,ogo_day
+applied,item,Not identifiable with current data,1,1,1,3,0,3,urhoro_word
+applied,item,Weakly supported / highly confounded,1,1,1,2,1,1,ɛvbe_goat
+applied,item,Weakly supported / highly confounded,1,1,1,3,2,1,ukato_farm
+applied,item,Weakly supported / highly confounded,1,1,2,6,4,2,ɔhɔhɔ_chicken
+applied,item,Weakly supported / highly confounded,1,1,1,4,1,3,ukhuahin_horn
+applied,item,Not identifiable with current data,1,1,1,3,0,3,arhumu_tail
+applied,item,Weakly supported / highly confounded,1,1,1,3,1,2,orhɔmi_soup
+applied,item,Weakly supported / highly confounded,2,1,13,26,13,13,agwa_dog
+applied,item,Weakly supported / highly confounded,1,1,1,3,2,1,uduʃi_palmwine
+applied,item,Weakly supported / highly confounded,1,1,1,3,1,2,oromu_orange
+applied,item,Weakly supported / highly confounded,1,1,1,3,1,2,irino_root
+applied,item,Weakly supported / highly confounded,1,1,1,2,1,1,erhan_stick
+applied,item,Not identifiable with current data,1,1,1,3,0,3,evbori_person
+applied,item,Weakly supported / highly confounded,1,1,5,15,10,5,ekworho_women
+applied,item,Weakly supported / highly confounded,1,1,5,15,10,5,ɔkworho_woman
+applied,item,Weakly supported / highly confounded,1,1,1,3,2,1,ikworho_women
+applied,item,Weakly supported / highly confounded,1,1,10,20,10,10,emɔ_children
+applied,item,Weakly supported / highly confounded,1,1,11,22,11,11,obɔ_hand
+applied,item,Not identifiable with current data,1,1,11,22,0,22,erɔ_knife
+applied,item,Not identifiable with current data,1,1,10,20,0,20,amɛ_water
+applied,item,Weakly supported / highly confounded,1,1,12,36,12,24,eranmi_meat
+applied,item,Not identifiable with current data,1,1,7,14,0,14,ekɛ_sand
+applied,D family,Supported only under restrictive assumptions,2,37,156,156,124,32,s1
+applied,D exact cell,Supported only under restrictive assumptions,1,5,5,5,4,1,s1|AG|your
+applied,D exact cell,Supported only under restrictive assumptions,1,7,7,7,6,1,s1|AG|this
+applied,D exact cell,Supported only under restrictive assumptions,1,2,2,2,1,1,s1|AG|cow
+applied,D exact cell,Supported only under restrictive assumptions,1,13,28,28,22,6,s1|GAB|my
+applied,D exact cell,Supported only under restrictive assumptions,1,13,21,21,16,5,s1|GAB|his
+applied,D exact cell,Supported only under restrictive assumptions,1,11,19,19,15,4,s1|GAB|big
+applied,D exact cell,Supported only under restrictive assumptions,1,10,10,10,7,3,s1|GAB|many
+applied,D exact cell,Supported only under restrictive assumptions,1,9,9,9,7,2,s1|GAB|this
+applied,D exact cell,Supported only under restrictive assumptions,1,9,9,9,7,2,s1|GAB|that
+applied,D exact cell,Supported only under restrictive assumptions,1,9,12,12,10,2,s1|GAB|these
+applied,D exact cell,Supported only under restrictive assumptions,1,10,10,10,7,3,s1|GAB|those
+applied,D exact,Supported only under restrictive assumptions,2,25,132,132,102,30,s1
+applied,D recording,Supported only under restrictive assumptions,2,17,49,49,26,23,s1
+applied,D other tones,Supported only under restrictive assumptions,1,12,86,86,59,27,s1
+applied,D recording and other tones,Supported only under restrictive assumptions,1,5,23,23,9,14,s1
+applied,D full match,Not identifiable with current data,0,0,0,0,0,0,s1
+applied,D family,Supported only under restrictive assumptions,3,37,172,173,21,152,s2
+applied,D exact cell,Supported only under restrictive assumptions,1,3,3,3,1,2,s2|C_0|my
+applied,D exact cell,Supported only under restrictive assumptions,1,3,7,7,4,3,s2|C_0|your
+applied,D exact cell,Supported only under restrictive assumptions,1,4,5,5,1,4,s2|C_0|her
+applied,D exact cell,Supported only under restrictive assumptions,1,8,10,10,2,8,s2|AG|my
+applied,D exact cell,Supported only under restrictive assumptions,1,5,5,5,1,4,s2|AG|your
+applied,D exact cell,Supported only under restrictive assumptions,1,7,7,7,1,6,s2|AG|this
+applied,D exact cell,Supported only under restrictive assumptions,1,13,28,28,2,26,s2|GAB|my
+applied,D exact cell,Supported only under restrictive assumptions,1,13,21,22,2,20,s2|GAB|his
+applied,D exact cell,Supported only under restrictive assumptions,1,11,19,19,1,18,s2|GAB|big
+applied,D exact cell,Supported only under restrictive assumptions,1,10,10,10,1,9,s2|GAB|many
+applied,D exact cell,Supported only under restrictive assumptions,1,9,9,9,1,8,s2|GAB|this
+applied,D exact cell,Supported only under restrictive assumptions,1,9,9,9,1,8,s2|GAB|that
+applied,D exact cell,Supported only under restrictive assumptions,1,9,12,12,1,11,s2|GAB|these
+applied,D exact cell,Supported only under restrictive assumptions,1,10,10,10,1,9,s2|GAB|those
+applied,D exact cell,Supported only under restrictive assumptions,1,3,5,5,1,4,s2|GAB|fat
+applied,D exact,Supported only under restrictive assumptions,3,33,160,161,21,140,s2
+applied,D recording,Supported only under restrictive assumptions,3,20,39,40,16,24,s2
+applied,D other tones,Supported only under restrictive assumptions,3,12,59,59,20,39,s2
+applied,D recording and other tones,Supported only under restrictive assumptions,3,7,22,22,12,10,s2
+applied,D full match,Not identifiable with current data,0,0,0,0,0,0,s2
+applied,F S2-H,Directly supported by comparable observations,3,7,21,21,21,0,all
+applied,F outside woman/women,Weakly supported / highly confounded,2,4,10,10,10,0,all
+applied,F S2-H,Directly supported by comparable observations,1,3,11,11,11,0,GAB
+applied,F outside woman/women,Not identifiable with current data,0,0,0,0,0,0,GAB
+applied,F S2-H,Directly supported by comparable observations,1,3,4,4,4,0,AG
+applied,F outside woman/women,Weakly supported / highly confounded,1,3,4,4,4,0,AG
+applied,F S2-H,Directly supported by comparable observations,1,1,6,6,6,0,C_0
+applied,F outside woman/women,Weakly supported / highly confounded,1,1,6,6,6,0,C_0
+applied,D family,Supported only under restrictive assumptions,1,4,4,4,1,3,s3
+applied,D exact cell,Supported only under restrictive assumptions,1,4,4,4,1,3,s3|AG|this
+applied,D exact,Supported only under restrictive assumptions,1,4,4,4,1,3,s3
+applied,D recording,Supported only under restrictive assumptions,1,3,3,3,1,2,s3
+applied,D other tones,Not identifiable with current data,0,0,0,0,0,0,s3
+applied,D recording and other tones,Not identifiable with current data,0,0,0,0,0,0,s3
+applied,D full match,Not identifiable with current data,0,0,0,0,0,0,s3
+applied,D family,Not identifiable with current data,0,0,0,0,0,0,s4
+applied,D exact,Not identifiable with current data,0,0,0,0,0,0,s4
+applied,D recording,Not identifiable with current data,0,0,0,0,0,0,s4
+applied,D other tones,Not identifiable with current data,0,0,0,0,0,0,s4
+applied,D recording and other tones,Not identifiable with current data,0,0,0,0,0,0,s4
+applied,D full match,Not identifiable with current data,0,0,0,0,0,0,s4
+C,inventory,Directly supported by comparable observations,3,38,170,265,106,159,all
+C,A/E mixed token,Weakly supported / highly confounded,1,8,67,134,67,67,all
+C,A/E mixed item,Weakly supported / highly confounded,3,8,100,167,73,94,all
+C,A/E within speaker item position variation,Not identifiable with current data,0,0,0,0,0,0,all
+C,item,Weakly supported / highly confounded,3,1,21,33,13,20,urhomi_head
+C,item,Weakly supported / highly confounded,3,1,14,20,7,13,ɔmɔ_child
+C,item,Not identifiable with current data,1,1,6,6,6,0,ikpigo_money
+C,item,Not identifiable with current data,1,1,2,2,0,2,imɔ_children
+C,item,Not identifiable with current data,1,1,1,1,0,1,irhue_noses
+C,item,Not identifiable with current data,1,1,1,1,0,1,agba_jaw
+C,item,Not identifiable with current data,1,1,1,1,0,1,uhuɔn_navel
+C,item,Not identifiable with current data,1,1,1,1,0,1,abɔ_arm
+C,item,Not identifiable with current data,1,1,1,1,0,1,ɛrhɛri_penis
+C,item,Not identifiable with current data,1,1,1,1,0,1,ikpaki_thigh
+C,item,Not identifiable with current data,1,1,1,1,0,1,erha_father
+C,item,Not identifiable with current data,1,1,2,2,0,2,iyo_mother
+C,item,Not identifiable with current data,1,1,1,1,0,1,ukpo_cloth
+C,item,Not identifiable with current data,1,1,1,1,0,1,udegbe_town
+C,item,Not identifiable with current data,1,1,1,1,0,1,erumu_bush
+C,item,Not identifiable with current data,1,1,1,1,0,1,ogo_day
+C,item,Not identifiable with current data,1,1,1,1,0,1,urhoro_word
+C,item,Not identifiable with current data,1,1,1,1,0,1,ɛvbe_goat
+C,item,Not identifiable with current data,1,1,1,1,1,0,ukato_farm
+C,item,Not identifiable with current data,1,1,2,2,2,0,ɔhɔhɔ_chicken
+C,item,Not identifiable with current data,1,1,1,1,1,0,ukhuahin_horn
+C,item,Not identifiable with current data,1,1,1,1,0,1,arhumu_tail
+C,item,Not identifiable with current data,1,1,1,1,0,1,orhɔmi_soup
+C,item,Weakly supported / highly confounded,2,1,13,22,9,13,agwa_dog
+C,item,Not identifiable with current data,1,1,1,1,1,0,uduʃi_palmwine
+C,item,Not identifiable with current data,1,1,1,1,0,1,oromu_orange
+C,item,Weakly supported / highly confounded,1,1,6,11,5,6,ɔmɔrhe_man
+C,item,Not identifiable with current data,1,1,1,1,0,1,evbori_person
+C,item,Not identifiable with current data,1,1,5,10,10,0,ekworho_women
+C,item,Not identifiable with current data,1,1,5,10,10,0,ɔkworho_woman
+C,item,Weakly supported / highly confounded,1,1,13,23,11,12,owa_house
+C,item,Not identifiable with current data,1,1,1,2,2,0,ikworho_women
+C,item,Weakly supported / highly confounded,1,1,10,20,10,10,emɔ_children
+C,item,Weakly supported / highly confounded,1,1,11,17,8,9,obɔ_hand
+C,item,Not identifiable with current data,1,1,10,18,0,18,erɔ_knife
+C,item,Not identifiable with current data,1,1,10,17,0,17,amɛ_water
+C,item,Weakly supported / highly confounded,1,1,12,21,10,11,eranmi_meat
+C,item,Not identifiable with current data,1,1,7,9,0,9,ekɛ_sand
+C,D family,Supported only under restrictive assumptions,2,17,111,111,85,26,s1
+C,D exact cell,Supported only under restrictive assumptions,1,2,2,2,1,1,s1|AG|cow
+C,D exact cell,Supported only under restrictive assumptions,1,13,24,24,18,6,s1|GAB|my
+C,D exact cell,Supported only under restrictive assumptions,1,12,18,18,14,4,s1|GAB|his
+C,D exact cell,Supported only under restrictive assumptions,1,11,17,17,13,4,s1|GAB|big
+C,D exact cell,Supported only under restrictive assumptions,1,8,8,8,5,3,s1|GAB|many
+C,D exact cell,Supported only under restrictive assumptions,1,6,6,6,4,2,s1|GAB|this
+C,D exact cell,Supported only under restrictive assumptions,1,8,8,8,7,1,s1|GAB|that
+C,D exact cell,Supported only under restrictive assumptions,1,9,11,11,9,2,s1|GAB|these
+C,D exact cell,Supported only under restrictive assumptions,1,9,9,9,7,2,s1|GAB|those
+C,D exact,Supported only under restrictive assumptions,2,16,103,103,78,25,s1
+C,D recording,Supported only under restrictive assumptions,2,9,35,35,18,17,s1
+C,D other tones,Supported only under restrictive assumptions,1,12,74,74,50,24,s1
+C,D recording and other tones,Supported only under restrictive assumptions,1,5,22,22,9,13,s1
+C,D full match,Not identifiable with current data,0,0,0,0,0,0,s1
+C,D family,Supported only under restrictive assumptions,3,35,154,154,21,133,s2
+C,D exact cell,Supported only under restrictive assumptions,1,3,3,3,1,2,s2|C_0|my
+C,D exact cell,Supported only under restrictive assumptions,1,3,7,7,4,3,s2|C_0|your
+C,D exact cell,Supported only under restrictive assumptions,1,4,5,5,1,4,s2|C_0|her
+C,D exact cell,Supported only under restrictive assumptions,1,7,9,9,2,7,s2|AG|my
+C,D exact cell,Supported only under restrictive assumptions,1,5,5,5,1,4,s2|AG|your
+C,D exact cell,Supported only under restrictive assumptions,1,7,7,7,1,6,s2|AG|this
+C,D exact cell,Supported only under restrictive assumptions,1,13,25,25,2,23,s2|GAB|my
+C,D exact cell,Supported only under restrictive assumptions,1,12,16,16,2,14,s2|GAB|his
+C,D exact cell,Supported only under restrictive assumptions,1,10,17,17,1,16,s2|GAB|big
+C,D exact cell,Supported only under restrictive assumptions,1,9,9,9,1,8,s2|GAB|many
+C,D exact cell,Supported only under restrictive assumptions,1,7,7,7,1,6,s2|GAB|this
+C,D exact cell,Supported only under restrictive assumptions,1,6,6,6,1,5,s2|GAB|that
+C,D exact cell,Supported only under restrictive assumptions,1,9,12,12,1,11,s2|GAB|these
+C,D exact cell,Supported only under restrictive assumptions,1,10,10,10,1,9,s2|GAB|those
+C,D exact cell,Supported only under restrictive assumptions,1,3,5,5,1,4,s2|GAB|fat
+C,D exact,Supported only under restrictive assumptions,3,31,143,143,21,122,s2
+C,D recording,Supported only under restrictive assumptions,3,19,37,37,16,21,s2
+C,D other tones,Supported only under restrictive assumptions,3,12,56,56,20,36,s2
+C,D recording and other tones,Supported only under restrictive assumptions,3,7,19,19,10,9,s2
+C,D full match,Not identifiable with current data,0,0,0,0,0,0,s2
+C,F S2-H,Directly supported by comparable observations,3,7,21,21,21,0,all
+C,F outside woman/women,Weakly supported / highly confounded,2,4,10,10,10,0,all
+C,F S2-H,Directly supported by comparable observations,1,3,11,11,11,0,GAB
+C,F outside woman/women,Not identifiable with current data,0,0,0,0,0,0,GAB
+C,F S2-H,Directly supported by comparable observations,1,3,4,4,4,0,AG
+C,F outside woman/women,Weakly supported / highly confounded,1,3,4,4,4,0,AG
+C,F S2-H,Directly supported by comparable observations,1,1,6,6,6,0,C_0
+C,F outside woman/women,Weakly supported / highly confounded,1,1,6,6,6,0,C_0
+C,D family,Not identifiable with current data,0,0,0,0,0,0,s3
+C,D exact,Not identifiable with current data,0,0,0,0,0,0,s3
+C,D recording,Not identifiable with current data,0,0,0,0,0,0,s3
+C,D other tones,Not identifiable with current data,0,0,0,0,0,0,s3
+C,D recording and other tones,Not identifiable with current data,0,0,0,0,0,0,s3
+C,D full match,Not identifiable with current data,0,0,0,0,0,0,s3
+C,D family,Not identifiable with current data,0,0,0,0,0,0,s4
+C,D exact,Not identifiable with current data,0,0,0,0,0,0,s4
+C,D recording,Not identifiable with current data,0,0,0,0,0,0,s4
+C,D other tones,Not identifiable with current data,0,0,0,0,0,0,s4
+C,D recording and other tones,Not identifiable with current data,0,0,0,0,0,0,s4
+C,D full match,Not identifiable with current data,0,0,0,0,0,0,s4
+B,inventory,Directly supported by comparable observations,3,42,187,320,144,176,all
+B,A/E mixed token,Weakly supported / highly confounded,3,22,97,194,97,97,all
+B,A/E mixed item,Weakly supported / highly confounded,3,22,129,226,104,122,all
+B,A/E within speaker item position variation,Not identifiable with current data,0,0,0,0,0,0,all
+B,item,Weakly supported / highly confounded,3,1,15,26,13,13,owa_house
+B,item,Weakly supported / highly confounded,2,1,13,21,8,13,ɔmɔrhe_man
+B,item,Weakly supported / highly confounded,1,1,5,8,3,5,erha_tree
+B,item,Weakly supported / highly confounded,3,1,21,39,19,20,urhomi_head
+B,item,Weakly supported / highly confounded,3,1,14,23,10,13,ɔmɔ_child
+B,item,Not identifiable with current data,1,1,6,9,9,0,ikpigo_money
+B,item,Weakly supported / highly confounded,1,1,2,4,2,2,imɔ_children
+B,item,Not identifiable with current data,1,1,1,1,1,0,eto_hair
+B,item,Weakly supported / highly confounded,1,1,1,2,1,1,irhue_noses
+B,item,Weakly supported / highly confounded,1,1,1,2,1,1,agba_jaw
+B,item,Not identifiable with current data,1,1,1,1,0,1,uhuɔn_navel
+B,item,Weakly supported / highly confounded,1,1,1,2,1,1,abɔ_arm
+B,item,Weakly supported / highly confounded,1,1,1,2,1,1,ɛrhɛri_penis
+B,item,Not identifiable with current data,1,1,1,1,0,1,ikpaki_thigh
+B,item,Weakly supported / highly confounded,1,1,1,2,1,1,erha_father
+B,item,Weakly supported / highly confounded,1,1,2,3,1,2,iyo_mother
+B,item,Not identifiable with current data,1,1,1,1,0,1,ukpo_cloth
+B,item,Weakly supported / highly confounded,1,1,1,2,1,1,udegbe_town
+B,item,Not identifiable with current data,1,1,1,1,0,1,erumu_bush
+B,item,Weakly supported / highly confounded,1,1,1,2,1,1,ogo_day
+B,item,Not identifiable with current data,1,1,1,1,0,1,urhoro_word
+B,item,Weakly supported / highly confounded,1,1,1,2,1,1,ɛvbe_goat
+B,item,Not identifiable with current data,1,1,1,2,2,0,ukato_farm
+B,item,Not identifiable with current data,1,1,2,4,4,0,ɔhɔhɔ_chicken
+B,item,Weakly supported / highly confounded,1,1,1,2,1,1,ukhuahin_horn
+B,item,Not identifiable with current data,1,1,1,2,0,2,arhumu_tail
+B,item,Weakly supported / highly confounded,1,1,1,2,1,1,orhɔmi_soup
+B,item,Weakly supported / highly confounded,2,1,13,22,9,13,agwa_dog
+B,item,Not identifiable with current data,1,1,1,2,2,0,uduʃi_palmwine
+B,item,Not identifiable with current data,1,1,1,1,0,1,oromu_orange
+B,item,Weakly supported / highly confounded,1,1,1,2,1,1,irino_root
+B,item,Not identifiable with current data,1,1,1,1,0,1,erhan_stick
+B,item,Not identifiable with current data,1,1,1,1,0,1,evbori_person
+B,item,Not identifiable with current data,1,1,5,10,10,0,ekworho_women
+B,item,Not identifiable with current data,1,1,5,10,10,0,ɔkworho_woman
+B,item,Not identifiable with current data,1,1,1,2,2,0,ikworho_women
+B,item,Weakly supported / highly confounded,1,1,10,20,10,10,emɔ_children
+B,item,Weakly supported / highly confounded,1,1,11,17,8,9,obɔ_hand
+B,item,Not identifiable with current data,1,1,10,18,0,18,erɔ_knife
+B,item,Not identifiable with current data,1,1,10,17,0,17,amɛ_water
+B,item,Weakly supported / highly confounded,1,1,12,21,10,11,eranmi_meat
+B,item,Not identifiable with current data,1,1,7,9,0,9,ekɛ_sand
+B,D family,Supported only under restrictive assumptions,2,17,111,111,85,26,s1
+B,D exact cell,Supported only under restrictive assumptions,1,2,2,2,1,1,s1|AG|cow
+B,D exact cell,Supported only under restrictive assumptions,1,13,24,24,18,6,s1|GAB|my
+B,D exact cell,Supported only under restrictive assumptions,1,12,18,18,14,4,s1|GAB|his
+B,D exact cell,Supported only under restrictive assumptions,1,11,17,17,13,4,s1|GAB|big
+B,D exact cell,Supported only under restrictive assumptions,1,8,8,8,5,3,s1|GAB|many
+B,D exact cell,Supported only under restrictive assumptions,1,6,6,6,4,2,s1|GAB|this
+B,D exact cell,Supported only under restrictive assumptions,1,8,8,8,7,1,s1|GAB|that
+B,D exact cell,Supported only under restrictive assumptions,1,9,11,11,9,2,s1|GAB|these
+B,D exact cell,Supported only under restrictive assumptions,1,9,9,9,7,2,s1|GAB|those
+B,D exact,Supported only under restrictive assumptions,2,16,103,103,78,25,s1
+B,D recording,Supported only under restrictive assumptions,2,9,35,35,18,17,s1
+B,D other tones,Supported only under restrictive assumptions,1,12,74,74,50,24,s1
+B,D recording and other tones,Supported only under restrictive assumptions,1,5,22,22,9,13,s1
+B,D full match,Not identifiable with current data,0,0,0,0,0,0,s1
+B,D family,Supported only under restrictive assumptions,3,35,154,154,21,133,s2
+B,D exact cell,Supported only under restrictive assumptions,1,3,3,3,1,2,s2|C_0|my
+B,D exact cell,Supported only under restrictive assumptions,1,3,7,7,4,3,s2|C_0|your
+B,D exact cell,Supported only under restrictive assumptions,1,4,5,5,1,4,s2|C_0|her
+B,D exact cell,Supported only under restrictive assumptions,1,7,9,9,2,7,s2|AG|my
+B,D exact cell,Supported only under restrictive assumptions,1,5,5,5,1,4,s2|AG|your
+B,D exact cell,Supported only under restrictive assumptions,1,7,7,7,1,6,s2|AG|this
+B,D exact cell,Supported only under restrictive assumptions,1,13,25,25,2,23,s2|GAB|my
+B,D exact cell,Supported only under restrictive assumptions,1,12,16,16,2,14,s2|GAB|his
+B,D exact cell,Supported only under restrictive assumptions,1,10,17,17,1,16,s2|GAB|big
+B,D exact cell,Supported only under restrictive assumptions,1,9,9,9,1,8,s2|GAB|many
+B,D exact cell,Supported only under restrictive assumptions,1,7,7,7,1,6,s2|GAB|this
+B,D exact cell,Supported only under restrictive assumptions,1,6,6,6,1,5,s2|GAB|that
+B,D exact cell,Supported only under restrictive assumptions,1,9,12,12,1,11,s2|GAB|these
+B,D exact cell,Supported only under restrictive assumptions,1,10,10,10,1,9,s2|GAB|those
+B,D exact cell,Supported only under restrictive assumptions,1,3,5,5,1,4,s2|GAB|fat
+B,D exact,Supported only under restrictive assumptions,3,31,143,143,21,122,s2
+B,D recording,Supported only under restrictive assumptions,3,19,37,37,16,21,s2
+B,D other tones,Supported only under restrictive assumptions,3,12,56,56,20,36,s2
+B,D recording and other tones,Supported only under restrictive assumptions,3,7,19,19,10,9,s2
+B,D full match,Not identifiable with current data,0,0,0,0,0,0,s2
+B,F S2-H,Directly supported by comparable observations,3,7,21,21,21,0,all
+B,F outside woman/women,Weakly supported / highly confounded,2,4,10,10,10,0,all
+B,F S2-H,Directly supported by comparable observations,1,3,11,11,11,0,GAB
+B,F outside woman/women,Not identifiable with current data,0,0,0,0,0,0,GAB
+B,F S2-H,Directly supported by comparable observations,1,3,4,4,4,0,AG
+B,F outside woman/women,Weakly supported / highly confounded,1,3,4,4,4,0,AG
+B,F S2-H,Directly supported by comparable observations,1,1,6,6,6,0,C_0
+B,F outside woman/women,Weakly supported / highly confounded,1,1,6,6,6,0,C_0
+B,D family,Not identifiable with current data,0,0,0,0,0,0,s3
+B,D exact,Not identifiable with current data,0,0,0,0,0,0,s3
+B,D recording,Not identifiable with current data,0,0,0,0,0,0,s3
+B,D other tones,Not identifiable with current data,0,0,0,0,0,0,s3
+B,D recording and other tones,Not identifiable with current data,0,0,0,0,0,0,s3
+B,D full match,Not identifiable with current data,0,0,0,0,0,0,s3
+B,D family,Not identifiable with current data,0,0,0,0,0,0,s4
+B,D exact,Not identifiable with current data,0,0,0,0,0,0,s4
+B,D recording,Not identifiable with current data,0,0,0,0,0,0,s4
+B,D other tones,Not identifiable with current data,0,0,0,0,0,0,s4
+B,D recording and other tones,Not identifiable with current data,0,0,0,0,0,0,s4
+B,D full match,Not identifiable with current data,0,0,0,0,0,0,s4
+GAB_C,inventory,Directly supported by comparable observations,1,15,125,220,95,125,all
+GAB_C,A/E mixed token,Weakly supported / highly confounded,1,8,67,134,67,67,all
+GAB_C,A/E mixed item,Weakly supported / highly confounded,1,8,86,153,73,80,all
+GAB_C,A/E within speaker item position variation,Not identifiable with current data,0,0,0,0,0,0,all
+GAB_C,item,Weakly supported / highly confounded,1,1,6,11,5,6,ɔmɔrhe_man
+GAB_C,item,Not identifiable with current data,1,1,1,1,0,1,evbori_person
+GAB_C,item,Not identifiable with current data,1,1,5,10,10,0,ekworho_women
+GAB_C,item,Not identifiable with current data,1,1,5,10,10,0,ɔkworho_woman
+GAB_C,item,Weakly supported / highly confounded,1,1,13,23,11,12,owa_house
+GAB_C,item,Not identifiable with current data,1,1,1,2,2,0,ikworho_women
+GAB_C,item,Weakly supported / highly confounded,1,1,10,20,10,10,emɔ_children
+GAB_C,item,Weakly supported / highly confounded,1,1,8,14,7,7,ɔmɔ_child
+GAB_C,item,Weakly supported / highly confounded,1,1,14,26,13,13,urhomi_head
+GAB_C,item,Weakly supported / highly confounded,1,1,11,17,8,9,obɔ_hand
+GAB_C,item,Weakly supported / highly confounded,1,1,12,21,9,12,agwa_dog
+GAB_C,item,Not identifiable with current data,1,1,10,18,0,18,erɔ_knife
+GAB_C,item,Not identifiable with current data,1,1,10,17,0,17,amɛ_water
+GAB_C,item,Weakly supported / highly confounded,1,1,12,21,10,11,eranmi_meat
+GAB_C,item,Not identifiable with current data,1,1,7,9,0,9,ekɛ_sand
+GAB_C,D family,Supported only under restrictive assumptions,1,15,109,109,84,25,s1
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,13,24,24,18,6,s1|GAB|my
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,12,18,18,14,4,s1|GAB|his
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,11,17,17,13,4,s1|GAB|big
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,8,8,8,5,3,s1|GAB|many
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,6,6,6,4,2,s1|GAB|this
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,8,8,8,7,1,s1|GAB|that
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,9,11,11,9,2,s1|GAB|these
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,9,9,9,7,2,s1|GAB|those
+GAB_C,D exact,Supported only under restrictive assumptions,1,14,101,101,77,24,s1
+GAB_C,D recording,Supported only under restrictive assumptions,1,7,33,33,17,16,s1
+GAB_C,D other tones,Supported only under restrictive assumptions,1,12,74,74,50,24,s1
+GAB_C,D recording and other tones,Supported only under restrictive assumptions,1,5,22,22,9,13,s1
+GAB_C,D full match,Not identifiable with current data,0,0,0,0,0,0,s1
+GAB_C,D family,Supported only under restrictive assumptions,1,14,111,111,11,100,s2
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,13,25,25,2,23,s2|GAB|my
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,12,16,16,2,14,s2|GAB|his
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,10,17,17,1,16,s2|GAB|big
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,9,9,9,1,8,s2|GAB|many
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,7,7,7,1,6,s2|GAB|this
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,6,6,6,1,5,s2|GAB|that
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,9,12,12,1,11,s2|GAB|these
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,10,10,10,1,9,s2|GAB|those
+GAB_C,D exact cell,Supported only under restrictive assumptions,1,3,5,5,1,4,s2|GAB|fat
+GAB_C,D exact,Supported only under restrictive assumptions,1,14,107,107,11,96,s2
+GAB_C,D recording,Supported only under restrictive assumptions,1,5,11,11,6,5,s2
+GAB_C,D other tones,Supported only under restrictive assumptions,1,6,38,38,11,27,s2
+GAB_C,D recording and other tones,Supported only under restrictive assumptions,1,3,6,6,3,3,s2
+GAB_C,D full match,Not identifiable with current data,0,0,0,0,0,0,s2
+GAB_C,F S2-H,Directly supported by comparable observations,1,3,11,11,11,0,all
+GAB_C,F outside woman/women,Not identifiable with current data,0,0,0,0,0,0,all
+GAB_C,F S2-H,Directly supported by comparable observations,1,3,11,11,11,0,GAB
+GAB_C,F outside woman/women,Not identifiable with current data,0,0,0,0,0,0,GAB
+GAB_C,F S2-H,Not identifiable with current data,0,0,0,0,0,0,AG
+GAB_C,F outside woman/women,Not identifiable with current data,0,0,0,0,0,0,AG
+GAB_C,F S2-H,Not identifiable with current data,0,0,0,0,0,0,C_0
+GAB_C,F outside woman/women,Not identifiable with current data,0,0,0,0,0,0,C_0
+GAB_C,D family,Not identifiable with current data,0,0,0,0,0,0,s3
+GAB_C,D exact,Not identifiable with current data,0,0,0,0,0,0,s3
+GAB_C,D recording,Not identifiable with current data,0,0,0,0,0,0,s3
+GAB_C,D other tones,Not identifiable with current data,0,0,0,0,0,0,s3
+GAB_C,D recording and other tones,Not identifiable with current data,0,0,0,0,0,0,s3
+GAB_C,D full match,Not identifiable with current data,0,0,0,0,0,0,s3
+GAB_C,D family,Not identifiable with current data,0,0,0,0,0,0,s4
+GAB_C,D exact,Not identifiable with current data,0,0,0,0,0,0,s4
+GAB_C,D recording,Not identifiable with current data,0,0,0,0,0,0,s4
+GAB_C,D other tones,Not identifiable with current data,0,0,0,0,0,0,s4
+GAB_C,D recording and other tones,Not identifiable with current data,0,0,0,0,0,0,s4
+GAB_C,D full match,Not identifiable with current data,0,0,0,0,0,0,s4
+controls,inventory,Directly supported by comparable observations,3,41,100,240,88,152,all
+controls,A/E mixed token,Weakly supported / highly confounded,3,35,78,193,88,105,all
+controls,A/E mixed item,Weakly supported / highly confounded,3,35,79,195,88,107,all
+controls,A/E within speaker item position variation,Not identifiable with current data,0,0,0,0,0,0,all
+controls,item,Weakly supported / highly confounded,3,1,10,20,10,10,owa_house
+controls,item,Weakly supported / highly confounded,2,1,7,21,7,14,urhomi_head
+controls,item,Weakly supported / highly confounded,1,1,1,2,1,1,eto_hair
+controls,item,Weakly supported / highly confounded,1,1,1,2,1,1,irhue_noses
+controls,item,Weakly supported / highly confounded,1,1,1,2,1,1,agba_jaw
+controls,item,Weakly supported / highly confounded,1,1,1,3,1,2,uhuɔn_navel
+controls,item,Weakly supported / highly confounded,2,1,8,16,8,8,obɔ_hand
+controls,item,Weakly supported / highly confounded,1,1,1,3,1,2,ɛrhɛri_penis
+controls,item,Weakly supported / highly confounded,1,1,1,3,1,2,ikpaki_thigh
+controls,item,Weakly supported / highly confounded,1,1,1,2,1,1,egbe_body
+controls,item,Not identifiable with current data,1,1,1,3,0,3,orhɔmi_soup
+controls,item,Weakly supported / highly confounded,1,1,1,3,2,1,uduʃi_palmwine
+controls,item,Weakly supported / highly confounded,1,1,1,3,1,2,irino_root
+controls,item,Weakly supported / highly confounded,1,1,1,2,1,1,erhan_stick
+controls,item,Weakly supported / highly confounded,1,1,1,2,1,1,ukpo_cloth
+controls,item,Weakly supported / highly confounded,1,1,1,3,1,2,udegbe_town
+controls,item,Weakly supported / highly confounded,1,1,1,2,1,1,odɛ_road
+controls,item,Weakly supported / highly confounded,1,1,1,3,2,1,ukato_farm
+controls,item,Weakly supported / highly confounded,1,1,1,3,1,2,erhurun_mountain
+controls,item,Weakly supported / highly confounded,1,1,2,4,2,2,ogo_day
+controls,item,Not identifiable with current data,1,1,1,3,0,3,urhoro_word
+controls,item,Weakly supported / highly confounded,1,1,1,2,1,1,ɛvbe_goat
+controls,item,Weakly supported / highly confounded,2,1,5,10,5,5,agwa_dog
+controls,item,Weakly supported / highly confounded,1,1,1,3,2,1,ɔhɔhɔ_chicken
+controls,item,Weakly supported / highly confounded,1,1,1,3,1,2,ukhuahin_horn
+controls,item,Not identifiable with current data,1,1,1,3,0,3,arhumu_tail
+controls,item,Weakly supported / highly confounded,1,1,1,2,1,1,erha_father
+controls,item,Weakly supported / highly confounded,1,1,1,2,1,1,iyo_mother
+controls,item,Weakly supported / highly confounded,2,1,3,6,2,4,ɔmɔ_child
+controls,item,Weakly supported / highly confounded,1,1,2,6,2,4,ɔmɔrhe_man
+controls,item,Weakly supported / highly confounded,1,1,5,15,10,5,ɔkworho_woman
+controls,item,Weakly supported / highly confounded,1,1,2,6,4,2,ekworho_women
+controls,item,Weakly supported / highly confounded,1,1,2,4,2,2,emɔ_children
+controls,item,Weakly supported / highly confounded,1,1,3,9,3,6,ɛlaa_cow
+controls,item,Weakly supported / highly confounded,1,1,1,2,1,1,ɛla_cow
+controls,item,Weakly supported / highly confounded,1,1,1,2,1,1,ɛla_cows
+controls,item,Weakly supported / highly confounded,1,1,1,3,1,2,ɛlaa_cows
+controls,item,Not identifiable with current data,1,1,7,14,0,14,erɔ_knife
+controls,item,Not identifiable with current data,1,1,6,12,0,12,amɛ_water
+controls,item,Weakly supported / highly confounded,1,1,7,21,7,14,eranmi_meat
+controls,item,Not identifiable with current data,1,1,5,10,0,10,ekɛ_sand
+controls,D family,Supported only under restrictive assumptions,2,41,97,97,69,28,s1
+controls,D exact cell,Supported only under restrictive assumptions,1,29,30,30,26,4,s1|AG|cit
+controls,D exact cell,Supported only under restrictive assumptions,1,14,35,35,23,12,s1|GAB|the
+controls,D exact cell,Supported only under restrictive assumptions,1,11,11,11,7,4,s1|GAB|cit
+controls,D exact cell,Supported only under restrictive assumptions,1,11,11,11,7,4,s1|GAB|one
+controls,D exact cell,Supported only under restrictive assumptions,1,10,10,10,6,4,s1|GAB|two
+controls,D exact,Supported only under restrictive assumptions,2,41,97,97,69,28,s1
+controls,D recording,Supported only under restrictive assumptions,2,37,74,74,49,25,s1
+controls,D other tones,Supported only under restrictive assumptions,2,34,75,75,49,26,s1
+controls,D recording and other tones,Supported only under restrictive assumptions,2,17,24,24,13,11,s1
+controls,D full match,Not identifiable with current data,0,0,0,0,0,0,s1
+controls,D family,Supported only under restrictive assumptions,2,41,97,97,16,81,s2
+controls,D exact cell,Supported only under restrictive assumptions,1,29,30,30,3,27,s2|AG|cit
+controls,D exact cell,Supported only under restrictive assumptions,1,14,35,35,7,28,s2|GAB|the
+controls,D exact cell,Supported only under restrictive assumptions,1,11,11,11,2,9,s2|GAB|cit
+controls,D exact cell,Supported only under restrictive assumptions,1,11,11,11,2,9,s2|GAB|one
+controls,D exact cell,Supported only under restrictive assumptions,1,10,10,10,2,8,s2|GAB|two
+controls,D exact,Supported only under restrictive assumptions,2,41,97,97,16,81,s2
+controls,D recording,Supported only under restrictive assumptions,2,34,53,53,13,40,s2
+controls,D other tones,Supported only under restrictive assumptions,2,20,41,41,12,29,s2
+controls,D recording and other tones,Supported only under restrictive assumptions,2,13,15,15,5,10,s2
+controls,D full match,Not identifiable with current data,0,0,0,0,0,0,s2
+controls,F S2-H,Directly supported by comparable observations,2,9,16,16,16,0,all
+controls,F outside woman/women,Weakly supported / highly confounded,2,7,9,9,9,0,all
+controls,F S2-H,Directly supported by comparable observations,1,6,13,13,13,0,GAB
+controls,F outside woman/women,Weakly supported / highly confounded,1,4,6,6,6,0,GAB
+controls,F S2-H,Directly supported by comparable observations,1,3,3,3,3,0,AG
+controls,F outside woman/women,Weakly supported / highly confounded,1,3,3,3,3,0,AG
+controls,F S2-H,Not identifiable with current data,0,0,0,0,0,0,C_0
+controls,F outside woman/women,Not identifiable with current data,0,0,0,0,0,0,C_0
+controls,D family,Not identifiable with current data,0,0,0,0,0,0,s3
+controls,D exact,Not identifiable with current data,0,0,0,0,0,0,s3
+controls,D recording,Not identifiable with current data,0,0,0,0,0,0,s3
+controls,D other tones,Not identifiable with current data,0,0,0,0,0,0,s3
+controls,D recording and other tones,Not identifiable with current data,0,0,0,0,0,0,s3
+controls,D full match,Not identifiable with current data,0,0,0,0,0,0,s3
+controls,D family,Not identifiable with current data,0,0,0,0,0,0,s4
+controls,D exact,Not identifiable with current data,0,0,0,0,0,0,s4
+controls,D recording,Not identifiable with current data,0,0,0,0,0,0,s4
+controls,D other tones,Not identifiable with current data,0,0,0,0,0,0,s4
+controls,D recording and other tones,Not identifiable with current data,0,0,0,0,0,0,s4
+controls,D full match,Not identifiable with current data,0,0,0,0,0,0,s4
+all,B item,Supported only under restrictive assumptions,3,35,264,633,236,397,both contexts
+all,B item per item,Supported only under restrictive assumptions,3,1,25,50,25,25,owa_house
+all,B item per item,Supported only under restrictive assumptions,2,1,16,48,16,32,ɔmɔrhe_man
+all,B item per item,Supported only under restrictive assumptions,3,1,28,84,28,56,urhomi_head
+all,B item per item,Supported only under restrictive assumptions,3,1,17,34,16,18,ɔmɔ_child
+all,B item per item,Supported only under restrictive assumptions,1,1,2,4,2,2,eto_hair
+all,B item per item,Supported only under restrictive assumptions,1,1,2,4,2,2,irhue_noses
+all,B item per item,Supported only under restrictive assumptions,1,1,2,4,2,2,agba_jaw
+all,B item per item,Supported only under restrictive assumptions,1,1,2,5,2,3,uhuɔn_navel
+all,B item per item,Supported only under restrictive assumptions,1,1,2,6,2,4,ɛrhɛri_penis
+all,B item per item,Supported only under restrictive assumptions,1,1,2,6,2,4,ikpaki_thigh
+all,B item per item,Supported only under restrictive assumptions,1,1,2,4,2,2,erha_father
+all,B item per item,Supported only under restrictive assumptions,1,1,3,6,3,3,iyo_mother
+all,B item per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ukpo_cloth
+all,B item per item,Supported only under restrictive assumptions,1,1,2,6,2,4,udegbe_town
+all,B item per item,Supported only under restrictive assumptions,1,1,2,4,2,2,odɛ_road
+all,B item per item,Supported only under restrictive assumptions,1,1,3,6,3,3,ogo_day
+all,B item per item,Supported only under restrictive assumptions,1,1,2,6,0,6,urhoro_word
+all,B item per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ɛvbe_goat
+all,B item per item,Supported only under restrictive assumptions,1,1,2,6,4,2,ukato_farm
+all,B item per item,Supported only under restrictive assumptions,1,1,3,9,6,3,ɔhɔhɔ_chicken
+all,B item per item,Supported only under restrictive assumptions,1,1,2,7,2,5,ukhuahin_horn
+all,B item per item,Supported only under restrictive assumptions,1,1,2,6,0,6,arhumu_tail
+all,B item per item,Supported only under restrictive assumptions,1,1,2,6,1,5,orhɔmi_soup
+all,B item per item,Supported only under restrictive assumptions,2,1,18,36,18,18,agwa_dog
+all,B item per item,Supported only under restrictive assumptions,1,1,2,6,4,2,uduʃi_palmwine
+all,B item per item,Supported only under restrictive assumptions,1,1,2,6,2,4,irino_root
+all,B item per item,Supported only under restrictive assumptions,1,1,2,4,2,2,erhan_stick
+all,B item per item,Supported only under restrictive assumptions,1,1,7,21,14,7,ekworho_women
+all,B item per item,Supported only under restrictive assumptions,1,1,10,30,20,10,ɔkworho_woman
+all,B item per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+all,B item per item,Supported only under restrictive assumptions,2,1,19,38,19,19,obɔ_hand
+all,B item per item,Supported only under restrictive assumptions,1,1,18,36,0,36,erɔ_knife
+all,B item per item,Supported only under restrictive assumptions,1,1,16,32,0,32,amɛ_water
+all,B item per item,Supported only under restrictive assumptions,1,1,19,57,19,38,eranmi_meat
+all,B item per item,Supported only under restrictive assumptions,1,1,12,24,0,24,ekɛ_sand
+all,B same speaker,Supported only under restrictive assumptions,3,35,246,584,218,366,both contexts
+all,B same speaker per item,Supported only under restrictive assumptions,3,1,25,50,25,25,owa_house
+all,B same speaker per item,Supported only under restrictive assumptions,2,1,22,66,22,44,urhomi_head
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,2,2,eto_hair
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,2,2,irhue_noses
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,2,2,agba_jaw
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,5,2,3,uhuɔn_navel
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,6,2,4,ɛrhɛri_penis
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,6,2,4,ikpaki_thigh
+all,B same speaker per item,Supported only under restrictive assumptions,2,1,13,26,12,14,ɔmɔ_child
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,2,2,erha_father
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,3,6,3,3,iyo_mother
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ukpo_cloth
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,6,2,4,udegbe_town
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,2,2,odɛ_road
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,3,6,3,3,ogo_day
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,6,0,6,urhoro_word
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ɛvbe_goat
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,6,4,2,ukato_farm
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,3,9,6,3,ɔhɔhɔ_chicken
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,7,2,5,ukhuahin_horn
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,6,0,6,arhumu_tail
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,6,1,5,orhɔmi_soup
+all,B same speaker per item,Supported only under restrictive assumptions,2,1,18,36,18,18,agwa_dog
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,6,4,2,uduʃi_palmwine
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,6,2,4,irino_root
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,2,2,erhan_stick
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,9,27,9,18,ɔmɔrhe_man
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,7,21,14,7,ekworho_women
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,10,30,20,10,ɔkworho_woman
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,18,36,18,18,obɔ_hand
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,18,36,0,36,erɔ_knife
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,16,32,0,32,amɛ_water
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,19,57,19,38,eranmi_meat
+all,B same speaker per item,Supported only under restrictive assumptions,1,1,12,24,0,24,ekɛ_sand
+all,C same position,Supported only under restrictive assumptions,3,35,246,577,215,362,both contexts
+all,C same position per item,Supported only under restrictive assumptions,3,1,25,50,25,25,owa_house
+all,C same position per item,Supported only under restrictive assumptions,2,1,22,66,22,44,urhomi_head
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,4,2,2,eto_hair
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,4,2,2,irhue_noses
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,4,2,2,agba_jaw
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,4,2,2,uhuɔn_navel
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,6,2,4,ɛrhɛri_penis
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,6,2,4,ikpaki_thigh
+all,C same position per item,Supported only under restrictive assumptions,2,1,13,23,10,13,ɔmɔ_child
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,4,2,2,erha_father
+all,C same position per item,Supported only under restrictive assumptions,1,1,3,6,3,3,iyo_mother
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ukpo_cloth
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,6,2,4,udegbe_town
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,4,2,2,odɛ_road
+all,C same position per item,Supported only under restrictive assumptions,1,1,3,6,3,3,ogo_day
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,6,0,6,urhoro_word
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ɛvbe_goat
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,6,4,2,ukato_farm
+all,C same position per item,Supported only under restrictive assumptions,1,1,3,9,6,3,ɔhɔhɔ_chicken
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,6,2,4,ukhuahin_horn
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,6,0,6,arhumu_tail
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,4,0,4,orhɔmi_soup
+all,C same position per item,Supported only under restrictive assumptions,2,1,18,36,18,18,agwa_dog
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,6,4,2,uduʃi_palmwine
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,6,2,4,irino_root
+all,C same position per item,Supported only under restrictive assumptions,1,1,2,4,2,2,erhan_stick
+all,C same position per item,Supported only under restrictive assumptions,1,1,9,27,9,18,ɔmɔrhe_man
+all,C same position per item,Supported only under restrictive assumptions,1,1,7,21,14,7,ekworho_women
+all,C same position per item,Supported only under restrictive assumptions,1,1,10,30,20,10,ɔkworho_woman
+all,C same position per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+all,C same position per item,Supported only under restrictive assumptions,1,1,18,36,18,18,obɔ_hand
+all,C same position per item,Supported only under restrictive assumptions,1,1,18,36,0,36,erɔ_knife
+all,C same position per item,Supported only under restrictive assumptions,1,1,16,32,0,32,amɛ_water
+all,C same position per item,Supported only under restrictive assumptions,1,1,19,57,19,38,eranmi_meat
+all,C same position per item,Supported only under restrictive assumptions,1,1,12,24,0,24,ekɛ_sand
+all,C same recording,Supported only under restrictive assumptions,3,14,189,441,158,283,both contexts
+all,C same recording per item,Supported only under restrictive assumptions,2,1,22,44,22,22,owa_house
+all,C same recording per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ogo_day
+all,C same recording per item,Supported only under restrictive assumptions,1,1,9,27,9,18,ɔmɔrhe_man
+all,C same recording per item,Supported only under restrictive assumptions,1,1,6,18,12,6,ekworho_women
+all,C same recording per item,Supported only under restrictive assumptions,1,1,9,27,18,9,ɔkworho_woman
+all,C same recording per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+all,C same recording per item,Supported only under restrictive assumptions,1,1,10,20,10,10,ɔmɔ_child
+all,C same recording per item,Supported only under restrictive assumptions,1,1,20,60,20,40,urhomi_head
+all,C same recording per item,Supported only under restrictive assumptions,1,1,18,36,18,18,obɔ_hand
+all,C same recording per item,Supported only under restrictive assumptions,1,1,16,32,16,16,agwa_dog
+all,C same recording per item,Supported only under restrictive assumptions,1,1,18,36,0,36,erɔ_knife
+all,C same recording per item,Supported only under restrictive assumptions,1,1,16,32,0,32,amɛ_water
+all,C same recording per item,Supported only under restrictive assumptions,1,1,19,57,19,38,eranmi_meat
+all,C same recording per item,Supported only under restrictive assumptions,1,1,12,24,0,24,ekɛ_sand
+all,C same form variant,Supported only under restrictive assumptions,3,27,211,493,180,313,both contexts
+all,C same form variant per item,Supported only under restrictive assumptions,3,1,23,46,23,23,owa_house
+all,C same form variant per item,Supported only under restrictive assumptions,2,1,22,66,22,44,urhomi_head
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,2,4,2,2,agba_jaw
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,2,6,2,4,ɛrhɛri_penis
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,2,6,2,4,ikpaki_thigh
+all,C same form variant per item,Supported only under restrictive assumptions,2,1,12,21,9,12,ɔmɔ_child
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,2,4,2,2,erha_father
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,3,6,3,3,iyo_mother
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ukpo_cloth
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,2,4,2,2,odɛ_road
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,3,6,3,3,ogo_day
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,2,6,0,6,urhoro_word
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ɛvbe_goat
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,2,6,4,2,ukato_farm
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,2,6,0,6,arhumu_tail
+all,C same form variant per item,Supported only under restrictive assumptions,2,1,10,20,10,10,agwa_dog
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,2,6,4,2,uduʃi_palmwine
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,2,4,2,2,erhan_stick
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,5,15,5,10,ɔmɔrhe_man
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,6,18,12,6,ekworho_women
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,10,30,20,10,ɔkworho_woman
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,18,36,18,18,obɔ_hand
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,18,36,0,36,erɔ_knife
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,16,32,0,32,amɛ_water
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,19,57,19,38,eranmi_meat
+all,C same form variant per item,Supported only under restrictive assumptions,1,1,10,20,0,20,ekɛ_sand
+all,C multiple triggers,Supported only under restrictive assumptions,3,16,157,376,145,231,all
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,7,7,7,0,C_0|ɔmɔrhe_man|s1|H short;tall;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,7,7,0,7,C_0|ɔmɔrhe_man|s2|L short;tall;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,7,7,0,7,C_0|ɔmɔrhe_man|s3|L short;tall;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,C_0|erha_tree|s1|H big;that;this
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,0,5,C_0|erha_tree|s2|L big;that;this
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,6,0,C_0|urhomi_head|s1|H her;his;my;your
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,0,6,C_0|urhomi_head|s2|L her;his;my;your
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,0,6,C_0|urhomi_head|s3|L her;his;my;your
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,4,4,4,0,C_0|ɔmɔ_child|s1|H her;his;my;your
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,4,4,0,4,C_0|ɔmɔ_child|s2|L her;his;my;your
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,6,0,C_0|ikpigo_money|s1|H her;my;your
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,6,0,C_0|ikpigo_money|s2|H her;my;your
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,0,6,C_0|ikpigo_money|s3|L her;my;your
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,2,2,2,0,C_0|imɔ_children|s1|H her;their
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,2,2,0,2,C_0|imɔ_children|s2|L her;their
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,2,2,2,0,AG|ɔmɔ_child|s1|H this;your
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,2,2,0,2,AG|ɔmɔ_child|s2|L this;your
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,7,7,7,0,GAB|ɔmɔrhe_man|s1|H big;his;my;their
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,7,8,0,8,GAB|ɔmɔrhe_man|s2|L big;his;my;their
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,0,6,GAB|ɔmɔrhe_man|s3|L big;his;my;their
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ekworho_women|s1|H his;many;my;these;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ekworho_women|s2|H his;many;my;these;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,0,5,GAB|ekworho_women|s3|L his;many;my;these;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔkworho_woman|s1|H big;his;my;that;this
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔkworho_woman|s2|H big;his;my;that;this
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,0,5,GAB|ɔkworho_woman|s3|L big;his;my;that;this
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,13,13,13,0,GAB|owa_house|s1|H big;his;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,13,13,0,13,GAB|owa_house|s2|L big;his;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,10,10,10,0,GAB|emɔ_children|s1|H fat;his;many;my;these;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,10,10,0,10,GAB|emɔ_children|s2|L fat;his;many;my;these;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,8,8,8,0,GAB|ɔmɔ_child|s1|H big;his;my;that;this
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,8,8,0,8,GAB|ɔmɔ_child|s2|L big;his;my;that;this
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,14,14,14,0,GAB|urhomi_head|s1|H big;his;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,14,14,0,14,GAB|urhomi_head|s2|L big;his;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,14,14,0,14,GAB|urhomi_head|s3|L big;his;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,11,11,11,0,GAB|obɔ_hand|s1|H big;his;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,11,11,0,11,GAB|obɔ_hand|s2|L big;his;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,12,12,12,0,GAB|agwa_dog|s1|H big;his;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,12,12,0,12,GAB|agwa_dog|s2|L big;his;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,11,11,0,11,GAB|erɔ_knife|s1|L big;his;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,11,11,0,11,GAB|erɔ_knife|s2|L big;his;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,10,10,0,10,GAB|amɛ_water|s1|L his;large;little;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,10,10,0,10,GAB|amɛ_water|s2|L his;large;little;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,12,12,12,0,GAB|eranmi_meat|s1|H big;fat;his;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,12,12,0,12,GAB|eranmi_meat|s2|L big;fat;his;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,12,12,0,12,GAB|eranmi_meat|s3|L big;fat;his;many;my;that;these;this;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,7,7,0,7,GAB|ekɛ_sand|s1|L big;his;many;my;those
+all,C multiple triggers details,Supported only under restrictive assumptions,1,1,7,7,0,7,GAB|ekɛ_sand|s2|L big;his;many;my;those
+all,C multiple families,Supported only under restrictive assumptions,3,14,139,328,121,207,all
+all,C multiple families details,Supported only under restrictive assumptions,1,1,7,7,7,0,C_0|ɔmɔrhe_man|s1|H short;tall;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,7,7,0,7,C_0|ɔmɔrhe_man|s2|L short;tall;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,7,7,0,7,C_0|ɔmɔrhe_man|s3|L short;tall;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,C_0|erha_tree|s1|H big;that;this
+all,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,0,5,C_0|erha_tree|s2|L big;that;this
+all,C multiple families details,Supported only under restrictive assumptions,1,1,2,2,2,0,AG|ɔmɔ_child|s1|H this;your
+all,C multiple families details,Supported only under restrictive assumptions,1,1,2,2,0,2,AG|ɔmɔ_child|s2|L this;your
+all,C multiple families details,Supported only under restrictive assumptions,1,1,7,7,7,0,GAB|ɔmɔrhe_man|s1|H big;his;my;their
+all,C multiple families details,Supported only under restrictive assumptions,1,1,7,8,0,8,GAB|ɔmɔrhe_man|s2|L big;his;my;their
+all,C multiple families details,Supported only under restrictive assumptions,1,1,6,6,0,6,GAB|ɔmɔrhe_man|s3|L big;his;my;their
+all,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ekworho_women|s1|H his;many;my;these;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ekworho_women|s2|H his;many;my;these;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,0,5,GAB|ekworho_women|s3|L his;many;my;these;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔkworho_woman|s1|H big;his;my;that;this
+all,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔkworho_woman|s2|H big;his;my;that;this
+all,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,0,5,GAB|ɔkworho_woman|s3|L big;his;my;that;this
+all,C multiple families details,Supported only under restrictive assumptions,1,1,13,13,13,0,GAB|owa_house|s1|H big;his;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,13,13,0,13,GAB|owa_house|s2|L big;his;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,10,10,10,0,GAB|emɔ_children|s1|H fat;his;many;my;these;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,10,10,0,10,GAB|emɔ_children|s2|L fat;his;many;my;these;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,8,8,8,0,GAB|ɔmɔ_child|s1|H big;his;my;that;this
+all,C multiple families details,Supported only under restrictive assumptions,1,1,8,8,0,8,GAB|ɔmɔ_child|s2|L big;his;my;that;this
+all,C multiple families details,Supported only under restrictive assumptions,1,1,14,14,14,0,GAB|urhomi_head|s1|H big;his;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,14,14,0,14,GAB|urhomi_head|s2|L big;his;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,14,14,0,14,GAB|urhomi_head|s3|L big;his;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,11,11,11,0,GAB|obɔ_hand|s1|H big;his;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,11,11,0,11,GAB|obɔ_hand|s2|L big;his;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,12,12,12,0,GAB|agwa_dog|s1|H big;his;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,12,12,0,12,GAB|agwa_dog|s2|L big;his;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,11,11,0,11,GAB|erɔ_knife|s1|L big;his;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,11,11,0,11,GAB|erɔ_knife|s2|L big;his;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,10,10,0,10,GAB|amɛ_water|s1|L his;large;little;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,10,10,0,10,GAB|amɛ_water|s2|L his;large;little;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,12,12,12,0,GAB|eranmi_meat|s1|H big;fat;his;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,12,12,0,12,GAB|eranmi_meat|s2|L big;fat;his;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,12,12,0,12,GAB|eranmi_meat|s3|L big;fat;his;many;my;that;these;this;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,7,7,0,7,GAB|ekɛ_sand|s1|L big;his;many;my;those
+all,C multiple families details,Supported only under restrictive assumptions,1,1,7,7,0,7,GAB|ekɛ_sand|s2|L big;his;many;my;those
+all,positive control,Weakly supported / highly confounded,1,29,30,30,26,4,AG|s1|cit
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|cit
+all,positive control,Weakly supported / highly confounded,1,11,11,11,7,4,GAB|s1|cit
+all,positive control,Weakly supported / highly confounded,1,29,30,30,3,27,AG|s2|cit
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|cit
+all,positive control,Weakly supported / highly confounded,1,11,11,11,2,9,GAB|s2|cit
+all,positive control,Not identifiable with current data,1,14,14,14,0,14,AG|s3|cit
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|cit
+all,positive control,Not identifiable with current data,1,4,4,4,0,4,GAB|s3|cit
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|cit
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|cit
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|cit
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|num_nine
+all,positive control,Not identifiable with current data,1,1,1,1,1,0,C_0|s1|num_nine
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|num_nine
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|num_nine
+all,positive control,Not identifiable with current data,1,1,1,1,0,1,C_0|s2|num_nine
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|num_nine
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|num_nine
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|num_nine
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s3|num_nine
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|num_nine
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|num_nine
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|num_nine
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|num_ten
+all,positive control,Not identifiable with current data,1,1,1,1,1,0,C_0|s1|num_ten
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|num_ten
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|num_ten
+all,positive control,Not identifiable with current data,1,1,1,1,0,1,C_0|s2|num_ten
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|num_ten
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|num_ten
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|num_ten
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s3|num_ten
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|num_ten
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|num_ten
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|num_ten
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|numeral_unspecified_adjudicated
+all,positive control,Not identifiable with current data,1,1,1,1,1,0,C_0|s1|numeral_unspecified_adjudicated
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|numeral_unspecified_adjudicated
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|numeral_unspecified_adjudicated
+all,positive control,Not identifiable with current data,1,1,1,1,0,1,C_0|s2|numeral_unspecified_adjudicated
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|numeral_unspecified_adjudicated
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|numeral_unspecified_adjudicated
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|numeral_unspecified_adjudicated
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s3|numeral_unspecified_adjudicated
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|numeral_unspecified_adjudicated
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|numeral_unspecified_adjudicated
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|numeral_unspecified_adjudicated
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|one
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|one
+all,positive control,Weakly supported / highly confounded,1,11,11,11,7,4,GAB|s1|one
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|one
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|one
+all,positive control,Weakly supported / highly confounded,1,11,11,11,2,9,GAB|s2|one
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|one
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|one
+all,positive control,Not identifiable with current data,1,3,3,3,0,3,GAB|s3|one
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|one
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|one
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|one
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|the
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|the
+all,positive control,Weakly supported / highly confounded,1,14,35,35,23,12,GAB|s1|the
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|the
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|the
+all,positive control,Weakly supported / highly confounded,1,14,35,35,7,28,GAB|s2|the
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|the
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|the
+all,positive control,Not identifiable with current data,1,7,16,16,0,16,GAB|s3|the
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|the
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|the
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|the
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|two
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|two
+all,positive control,Weakly supported / highly confounded,1,10,10,10,6,4,GAB|s1|two
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|two
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|two
+all,positive control,Weakly supported / highly confounded,1,10,10,10,2,8,GAB|s2|two
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|two
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|two
+all,positive control,Not identifiable with current data,1,3,3,3,0,3,GAB|s3|two
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|two
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|two
+all,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|two
+C_screen,B item,Supported only under restrictive assumptions,3,31,236,406,159,247,both contexts
+C_screen,B item per item,Supported only under restrictive assumptions,3,1,28,50,18,32,urhomi_head
+C_screen,B item per item,Supported only under restrictive assumptions,3,1,16,24,9,15,ɔmɔ_child
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,1,2,irhue_noses
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,1,2,agba_jaw
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,0,3,uhuɔn_navel
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ɛrhɛri_penis
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,1,2,ikpaki_thigh
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,2,0,2,erha_father
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,3,4,1,3,iyo_mother
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,1,2,ukpo_cloth
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,0,3,udegbe_town
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,1,2,ogo_day
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,4,0,4,urhoro_word
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,1,2,ɛvbe_goat
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,2,1,ukato_farm
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,3,3,3,0,ɔhɔhɔ_chicken
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,2,1,ukhuahin_horn
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,0,3,arhumu_tail
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,0,3,orhɔmi_soup
+C_screen,B item per item,Supported only under restrictive assumptions,2,1,17,29,13,16,agwa_dog
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,3,0,uduʃi_palmwine
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,8,16,7,9,ɔmɔrhe_man
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,7,16,14,2,ekworho_women
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,10,25,20,5,ɔkworho_woman
+C_screen,B item per item,Supported only under restrictive assumptions,3,1,21,38,18,20,owa_house
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+C_screen,B item per item,Supported only under restrictive assumptions,2,1,19,27,16,11,obɔ_hand
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,16,29,0,29,erɔ_knife
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,15,24,0,24,amɛ_water
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,18,36,15,21,eranmi_meat
+C_screen,B item per item,Supported only under restrictive assumptions,1,1,11,14,0,14,ekɛ_sand
+C_screen,B same speaker,Supported only under restrictive assumptions,2,31,219,386,155,231,both contexts
+C_screen,B same speaker per item,Supported only under restrictive assumptions,2,1,22,44,18,26,urhomi_head
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,1,2,irhue_noses
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,1,2,agba_jaw
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,0,3,uhuɔn_navel
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ɛrhɛri_penis
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,1,2,ikpaki_thigh
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,2,0,2,erha_father
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,3,4,1,3,iyo_mother
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,1,2,ukpo_cloth
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,0,3,udegbe_town
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,1,2,ogo_day
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,0,4,urhoro_word
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,1,2,ɛvbe_goat
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,2,1,ukato_farm
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,3,3,3,0,ɔhɔhɔ_chicken
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,2,1,ukhuahin_horn
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,0,3,arhumu_tail
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,0,3,orhɔmi_soup
+C_screen,B same speaker per item,Supported only under restrictive assumptions,2,1,17,29,13,16,agwa_dog
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,3,0,uduʃi_palmwine
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,8,16,7,9,ɔmɔrhe_man
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,7,16,14,2,ekworho_women
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,10,25,20,5,ɔkworho_woman
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,17,31,15,16,owa_house
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,10,18,9,9,ɔmɔ_child
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,18,26,15,11,obɔ_hand
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,16,29,0,29,erɔ_knife
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,15,24,0,24,amɛ_water
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,18,36,15,21,eranmi_meat
+C_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,11,14,0,14,ekɛ_sand
+C_screen,C same position,Supported only under restrictive assumptions,2,28,213,343,144,199,both contexts
+C_screen,C same position per item,Supported only under restrictive assumptions,2,1,22,38,18,20,urhomi_head
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,irhue_noses
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,agba_jaw
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,uhuɔn_navel
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ikpaki_thigh
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,erha_father
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,3,3,0,3,iyo_mother
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ukpo_cloth
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,udegbe_town
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ogo_day
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,urhoro_word
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ɛvbe_goat
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,3,3,3,0,ɔhɔhɔ_chicken
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,2,0,ukhuahin_horn
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,orhɔmi_soup
+C_screen,C same position per item,Supported only under restrictive assumptions,2,1,17,28,12,16,agwa_dog
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,2,0,uduʃi_palmwine
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,8,14,7,7,ɔmɔrhe_man
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,7,14,14,0,ekworho_women
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,10,20,20,0,ɔkworho_woman
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,17,31,15,16,owa_house
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,10,18,9,9,ɔmɔ_child
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,18,26,15,11,obɔ_hand
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,16,29,0,29,erɔ_knife
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,15,24,0,24,amɛ_water
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,18,31,15,16,eranmi_meat
+C_screen,C same position per item,Supported only under restrictive assumptions,1,1,11,14,0,14,ekɛ_sand
+C_screen,C same recording,Supported only under restrictive assumptions,2,14,176,303,132,171,both contexts
+C_screen,C same recording per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ogo_day
+C_screen,C same recording per item,Supported only under restrictive assumptions,1,1,8,14,7,7,ɔmɔrhe_man
+C_screen,C same recording per item,Supported only under restrictive assumptions,1,1,6,12,12,0,ekworho_women
+C_screen,C same recording per item,Supported only under restrictive assumptions,1,1,9,18,18,0,ɔkworho_woman
+C_screen,C same recording per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+C_screen,C same recording per item,Supported only under restrictive assumptions,1,1,10,18,9,9,ɔmɔ_child
+C_screen,C same recording per item,Supported only under restrictive assumptions,1,1,20,36,18,18,urhomi_head
+C_screen,C same recording per item,Supported only under restrictive assumptions,1,1,18,26,15,11,obɔ_hand
+C_screen,C same recording per item,Supported only under restrictive assumptions,1,1,15,26,12,14,agwa_dog
+C_screen,C same recording per item,Supported only under restrictive assumptions,1,1,16,29,14,15,owa_house
+C_screen,C same recording per item,Supported only under restrictive assumptions,1,1,16,29,0,29,erɔ_knife
+C_screen,C same recording per item,Supported only under restrictive assumptions,1,1,15,24,0,24,amɛ_water
+C_screen,C same recording per item,Supported only under restrictive assumptions,1,1,18,31,15,16,eranmi_meat
+C_screen,C same recording per item,Supported only under restrictive assumptions,1,1,11,14,0,14,ekɛ_sand
+C_screen,C same form variant,Supported only under restrictive assumptions,2,22,177,284,121,163,both contexts
+C_screen,C same form variant per item,Supported only under restrictive assumptions,2,1,22,38,18,20,urhomi_head
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,0,2,agba_jaw
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ikpaki_thigh
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,0,2,erha_father
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,3,3,0,3,iyo_mother
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ukpo_cloth
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ogo_day
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,0,2,urhoro_word
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ɛvbe_goat
+C_screen,C same form variant per item,Supported only under restrictive assumptions,2,1,9,14,6,8,agwa_dog
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,2,0,uduʃi_palmwine
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,4,4,4,0,ɔmɔrhe_man
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,6,12,12,0,ekworho_women
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,10,20,20,0,ɔkworho_woman
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,10,19,9,10,owa_house
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,9,16,8,8,ɔmɔ_child
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,18,26,15,11,obɔ_hand
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,16,29,0,29,erɔ_knife
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,15,20,0,20,amɛ_water
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,18,31,15,16,eranmi_meat
+C_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,9,12,0,12,ekɛ_sand
+C_screen,C multiple triggers,Supported only under restrictive assumptions,3,15,143,237,99,138,all
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,0,6,C_0|urhomi_head|s2|L her;his;my;your
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,4,4,0,4,C_0|ɔmɔ_child|s2|L her;his;my;your
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,6,0,C_0|ikpigo_money|s2|H her;my;your
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,2,2,0,2,C_0|imɔ_children|s2|L her;their
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,2,2,0,2,AG|ɔmɔ_child|s2|L this;your
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔmɔrhe_man|s1|H big;his;my;their
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,0,6,GAB|ɔmɔrhe_man|s2|L big;his;my;their
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ekworho_women|s1|H his;many;my;these;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ekworho_women|s2|H his;many;my;these;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔkworho_woman|s1|H big;his;my;that;this
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔkworho_woman|s2|H big;his;my;that;this
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,11,11,11,0,GAB|owa_house|s1|H big;his;many;my;that;these;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,12,12,0,12,GAB|owa_house|s2|L big;his;many;my;that;these;this;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,10,10,10,0,GAB|emɔ_children|s1|H fat;his;many;my;these;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,10,10,0,10,GAB|emɔ_children|s2|L fat;his;many;my;these;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,7,7,0,7,GAB|ɔmɔ_child|s2|L big;his;my;that;this
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,7,7,7,0,GAB|ɔmɔ_child|s1|H big;his;my;that
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,13,13,13,0,GAB|urhomi_head|s1|H big;his;many;my;that;these;this;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,13,13,0,13,GAB|urhomi_head|s2|L big;his;many;my;that;these;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,9,9,0,9,GAB|obɔ_hand|s2|L big;his;many;my;these;this;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,8,8,8,0,GAB|obɔ_hand|s1|H big;his;my;that;these;this;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,12,12,0,12,GAB|agwa_dog|s2|L big;his;many;my;that;these;this;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,9,9,9,0,GAB|agwa_dog|s1|H big;his;my;that;these;this;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,10,10,0,10,GAB|erɔ_knife|s1|L big;his;many;my;these;this;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,8,8,0,8,GAB|erɔ_knife|s2|L big;his;many;my;these;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,8,8,0,8,GAB|amɛ_water|s1|L little;many;my;that;these;this;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,9,9,0,9,GAB|amɛ_water|s2|L his;large;little;many;my;these;this;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,10,10,10,0,GAB|eranmi_meat|s1|H big;fat;his;many;my;that;these;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,11,11,0,11,GAB|eranmi_meat|s2|L big;fat;his;many;my;that;these;this;those
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,0,6,GAB|ekɛ_sand|s1|L big;his;many;my
+C_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,3,3,0,3,GAB|ekɛ_sand|s2|L big;my;those
+C_screen,C multiple families,Supported only under restrictive assumptions,2,13,125,219,93,126,all
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,2,2,0,2,AG|ɔmɔ_child|s2|L this;your
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔmɔrhe_man|s1|H big;his;my;their
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,6,6,0,6,GAB|ɔmɔrhe_man|s2|L big;his;my;their
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ekworho_women|s1|H his;many;my;these;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ekworho_women|s2|H his;many;my;these;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔkworho_woman|s1|H big;his;my;that;this
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔkworho_woman|s2|H big;his;my;that;this
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,11,11,11,0,GAB|owa_house|s1|H big;his;many;my;that;these;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,12,12,0,12,GAB|owa_house|s2|L big;his;many;my;that;these;this;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,10,10,10,0,GAB|emɔ_children|s1|H fat;his;many;my;these;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,10,10,0,10,GAB|emɔ_children|s2|L fat;his;many;my;these;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,7,7,0,7,GAB|ɔmɔ_child|s2|L big;his;my;that;this
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,7,7,7,0,GAB|ɔmɔ_child|s1|H big;his;my;that
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,13,13,13,0,GAB|urhomi_head|s1|H big;his;many;my;that;these;this;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,13,13,0,13,GAB|urhomi_head|s2|L big;his;many;my;that;these;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,9,9,0,9,GAB|obɔ_hand|s2|L big;his;many;my;these;this;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,8,8,8,0,GAB|obɔ_hand|s1|H big;his;my;that;these;this;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,12,12,0,12,GAB|agwa_dog|s2|L big;his;many;my;that;these;this;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,9,9,9,0,GAB|agwa_dog|s1|H big;his;my;that;these;this;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,10,10,0,10,GAB|erɔ_knife|s1|L big;his;many;my;these;this;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,8,8,0,8,GAB|erɔ_knife|s2|L big;his;many;my;these;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,8,8,0,8,GAB|amɛ_water|s1|L little;many;my;that;these;this;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,9,9,0,9,GAB|amɛ_water|s2|L his;large;little;many;my;these;this;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,10,10,10,0,GAB|eranmi_meat|s1|H big;fat;his;many;my;that;these;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,11,11,0,11,GAB|eranmi_meat|s2|L big;fat;his;many;my;that;these;this;those
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,6,6,0,6,GAB|ekɛ_sand|s1|L big;his;many;my
+C_screen,C multiple families details,Supported only under restrictive assumptions,1,1,3,3,0,3,GAB|ekɛ_sand|s2|L big;my;those
+C_screen,positive control,Weakly supported / highly confounded,1,17,17,17,15,2,AG|s1|cit
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|cit
+C_screen,positive control,Weakly supported / highly confounded,1,11,11,11,7,4,GAB|s1|cit
+C_screen,positive control,Weakly supported / highly confounded,1,24,24,24,2,22,AG|s2|cit
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|cit
+C_screen,positive control,Weakly supported / highly confounded,1,6,6,6,2,4,GAB|s2|cit
+C_screen,positive control,Not identifiable with current data,1,9,9,9,0,9,AG|s3|cit
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|cit
+C_screen,positive control,Not identifiable with current data,1,4,4,4,0,4,GAB|s3|cit
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|cit
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|cit
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|cit
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|num_nine
+C_screen,positive control,Not identifiable with current data,1,1,1,1,1,0,C_0|s1|num_nine
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|num_nine
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|num_nine
+C_screen,positive control,Not identifiable with current data,1,1,1,1,0,1,C_0|s2|num_nine
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|num_nine
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|num_nine
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|num_nine
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s3|num_nine
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|num_nine
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|num_nine
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|num_nine
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|num_ten
+C_screen,positive control,Not identifiable with current data,1,1,1,1,1,0,C_0|s1|num_ten
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|num_ten
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|num_ten
+C_screen,positive control,Not identifiable with current data,1,1,1,1,0,1,C_0|s2|num_ten
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|num_ten
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|num_ten
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|num_ten
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s3|num_ten
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|num_ten
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|num_ten
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|num_ten
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|numeral_unspecified_adjudicated
+C_screen,positive control,Not identifiable with current data,1,1,1,1,1,0,C_0|s1|numeral_unspecified_adjudicated
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|numeral_unspecified_adjudicated
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|numeral_unspecified_adjudicated
+C_screen,positive control,Not identifiable with current data,1,1,1,1,0,1,C_0|s2|numeral_unspecified_adjudicated
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|numeral_unspecified_adjudicated
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|numeral_unspecified_adjudicated
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|numeral_unspecified_adjudicated
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s3|numeral_unspecified_adjudicated
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|numeral_unspecified_adjudicated
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|numeral_unspecified_adjudicated
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|numeral_unspecified_adjudicated
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|one
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|one
+C_screen,positive control,Not identifiable with current data,1,5,5,5,5,0,GAB|s1|one
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|one
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|one
+C_screen,positive control,Weakly supported / highly confounded,1,6,6,6,1,5,GAB|s2|one
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|one
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|one
+C_screen,positive control,Not identifiable with current data,1,3,3,3,0,3,GAB|s3|one
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|one
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|one
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|one
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|the
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|the
+C_screen,positive control,Weakly supported / highly confounded,1,13,29,29,20,9,GAB|s1|the
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|the
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|the
+C_screen,positive control,Weakly supported / highly confounded,1,13,23,23,5,18,GAB|s2|the
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|the
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|the
+C_screen,positive control,Not identifiable with current data,1,6,12,12,0,12,GAB|s3|the
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|the
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|the
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|the
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|two
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|two
+C_screen,positive control,Weakly supported / highly confounded,1,8,8,8,5,3,GAB|s1|two
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|two
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|two
+C_screen,positive control,Weakly supported / highly confounded,1,7,7,7,1,6,GAB|s2|two
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|two
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|two
+C_screen,positive control,Not identifiable with current data,1,2,2,2,0,2,GAB|s3|two
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|two
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|two
+C_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|two
+B_screen,B item,Supported only under restrictive assumptions,3,34,251,452,190,262,both contexts
+B_screen,B item per item,Supported only under restrictive assumptions,3,1,23,41,20,21,owa_house
+B_screen,B item per item,Supported only under restrictive assumptions,2,1,15,26,10,16,ɔmɔrhe_man
+B_screen,B item per item,Supported only under restrictive assumptions,3,1,28,56,24,32,urhomi_head
+B_screen,B item per item,Supported only under restrictive assumptions,3,1,16,27,12,15,ɔmɔ_child
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,2,2,0,eto_hair
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,4,2,2,irhue_noses
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,4,2,2,agba_jaw
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,0,3,uhuɔn_navel
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,1,2,ɛrhɛri_penis
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,1,2,ikpaki_thigh
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,1,2,erha_father
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,3,5,2,3,iyo_mother
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,1,2,ukpo_cloth
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,4,1,3,udegbe_town
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ogo_day
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,4,0,4,urhoro_word
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ɛvbe_goat
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,4,3,1,ukato_farm
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,3,5,5,0,ɔhɔhɔ_chicken
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ukhuahin_horn
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,4,0,4,arhumu_tail
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,4,1,3,orhɔmi_soup
+B_screen,B item per item,Supported only under restrictive assumptions,2,1,17,29,13,16,agwa_dog
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,4,4,0,uduʃi_palmwine
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,4,1,3,irino_root
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,2,3,1,2,erhan_stick
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,7,16,14,2,ekworho_women
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,10,25,20,5,ɔkworho_woman
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+B_screen,B item per item,Supported only under restrictive assumptions,2,1,19,27,16,11,obɔ_hand
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,16,29,0,29,erɔ_knife
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,15,24,0,24,amɛ_water
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,18,36,15,21,eranmi_meat
+B_screen,B item per item,Supported only under restrictive assumptions,1,1,11,14,0,14,ekɛ_sand
+B_screen,B same speaker,Supported only under restrictive assumptions,3,34,231,420,177,243,both contexts
+B_screen,B same speaker per item,Supported only under restrictive assumptions,3,1,23,41,20,21,owa_house
+B_screen,B same speaker per item,Supported only under restrictive assumptions,2,1,22,44,18,26,urhomi_head
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,2,2,0,eto_hair
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,2,2,irhue_noses
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,2,2,agba_jaw
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,0,3,uhuɔn_navel
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,1,2,ɛrhɛri_penis
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,1,2,ikpaki_thigh
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,1,2,erha_father
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,3,5,2,3,iyo_mother
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,1,2,ukpo_cloth
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,1,3,udegbe_town
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ogo_day
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,0,4,urhoro_word
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ɛvbe_goat
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,3,1,ukato_farm
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,3,5,5,0,ɔhɔhɔ_chicken
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ukhuahin_horn
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,0,4,arhumu_tail
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,1,3,orhɔmi_soup
+B_screen,B same speaker per item,Supported only under restrictive assumptions,2,1,17,29,13,16,agwa_dog
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,4,0,uduʃi_palmwine
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,4,1,3,irino_root
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,2,3,1,2,erhan_stick
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,8,16,7,9,ɔmɔrhe_man
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,7,16,14,2,ekworho_women
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,10,25,20,5,ɔkworho_woman
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,10,18,9,9,ɔmɔ_child
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,18,26,15,11,obɔ_hand
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,16,29,0,29,erɔ_knife
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,15,24,0,24,amɛ_water
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,18,36,15,21,eranmi_meat
+B_screen,B same speaker per item,Supported only under restrictive assumptions,1,1,11,14,0,14,ekɛ_sand
+B_screen,C same position,Supported only under restrictive assumptions,3,33,227,375,164,211,both contexts
+B_screen,C same position per item,Supported only under restrictive assumptions,2,1,21,39,19,20,owa_house
+B_screen,C same position per item,Supported only under restrictive assumptions,2,1,22,38,18,20,urhomi_head
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,2,0,eto_hair
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,4,2,2,irhue_noses
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,4,2,2,agba_jaw
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,uhuɔn_navel
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ikpaki_thigh
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,erha_father
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,3,5,2,3,iyo_mother
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ukpo_cloth
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,udegbe_town
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ogo_day
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,urhoro_word
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ɛvbe_goat
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,2,0,ukato_farm
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,3,3,3,0,ɔhɔhɔ_chicken
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ukhuahin_horn
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,arhumu_tail
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,orhɔmi_soup
+B_screen,C same position per item,Supported only under restrictive assumptions,2,1,17,28,12,16,agwa_dog
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,4,4,0,uduʃi_palmwine
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,irino_root
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,2,2,0,2,erhan_stick
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,8,14,7,7,ɔmɔrhe_man
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,7,14,14,0,ekworho_women
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,10,20,20,0,ɔkworho_woman
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,10,18,9,9,ɔmɔ_child
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,18,26,15,11,obɔ_hand
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,16,29,0,29,erɔ_knife
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,15,24,0,24,amɛ_water
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,18,31,15,16,eranmi_meat
+B_screen,C same position per item,Supported only under restrictive assumptions,1,1,11,14,0,14,ekɛ_sand
+B_screen,C same recording,Supported only under restrictive assumptions,3,14,180,313,138,175,both contexts
+B_screen,C same recording per item,Supported only under restrictive assumptions,2,1,20,37,18,19,owa_house
+B_screen,C same recording per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ogo_day
+B_screen,C same recording per item,Supported only under restrictive assumptions,1,1,8,14,7,7,ɔmɔrhe_man
+B_screen,C same recording per item,Supported only under restrictive assumptions,1,1,6,12,12,0,ekworho_women
+B_screen,C same recording per item,Supported only under restrictive assumptions,1,1,9,18,18,0,ɔkworho_woman
+B_screen,C same recording per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+B_screen,C same recording per item,Supported only under restrictive assumptions,1,1,10,18,9,9,ɔmɔ_child
+B_screen,C same recording per item,Supported only under restrictive assumptions,1,1,20,36,18,18,urhomi_head
+B_screen,C same recording per item,Supported only under restrictive assumptions,1,1,18,26,15,11,obɔ_hand
+B_screen,C same recording per item,Supported only under restrictive assumptions,1,1,15,26,12,14,agwa_dog
+B_screen,C same recording per item,Supported only under restrictive assumptions,1,1,16,29,0,29,erɔ_knife
+B_screen,C same recording per item,Supported only under restrictive assumptions,1,1,15,24,0,24,amɛ_water
+B_screen,C same recording per item,Supported only under restrictive assumptions,1,1,18,31,15,16,eranmi_meat
+B_screen,C same recording per item,Supported only under restrictive assumptions,1,1,11,14,0,14,ekɛ_sand
+B_screen,C same form variant,Supported only under restrictive assumptions,3,25,185,304,135,169,both contexts
+B_screen,C same form variant per item,Supported only under restrictive assumptions,2,1,12,23,11,12,owa_house
+B_screen,C same form variant per item,Supported only under restrictive assumptions,2,1,22,38,18,20,urhomi_head
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,4,2,2,agba_jaw
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ikpaki_thigh
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,0,2,erha_father
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,3,5,2,3,iyo_mother
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,0,2,ukpo_cloth
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ogo_day
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,0,2,urhoro_word
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,4,2,2,ɛvbe_goat
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,2,0,ukato_farm
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,0,2,arhumu_tail
+B_screen,C same form variant per item,Supported only under restrictive assumptions,2,1,9,14,6,8,agwa_dog
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,4,4,0,uduʃi_palmwine
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,2,2,0,2,erhan_stick
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,4,4,4,0,ɔmɔrhe_man
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,6,12,12,0,ekworho_women
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,10,20,20,0,ɔkworho_woman
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,12,24,12,12,emɔ_children
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,9,16,8,8,ɔmɔ_child
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,18,26,15,11,obɔ_hand
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,16,29,0,29,erɔ_knife
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,15,20,0,20,amɛ_water
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,18,31,15,16,eranmi_meat
+B_screen,C same form variant per item,Supported only under restrictive assumptions,1,1,9,12,0,12,ekɛ_sand
+B_screen,C multiple triggers,Supported only under restrictive assumptions,3,16,155,265,115,150,all
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,7,7,0,7,C_0|ɔmɔrhe_man|s2|L short;tall;that;these;this;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,3,3,3,0,C_0|ɔmɔrhe_man|s1|H short;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,3,3,3,0,C_0|erha_tree|s1|H big;that;this
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,0,5,C_0|erha_tree|s2|L big;that;this
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,6,0,C_0|urhomi_head|s1|H her;his;my;your
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,0,6,C_0|urhomi_head|s2|L her;his;my;your
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,4,4,0,4,C_0|ɔmɔ_child|s2|L her;his;my;your
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,6,0,C_0|ikpigo_money|s2|H her;my;your
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,2,2,2,0,C_0|imɔ_children|s1|H her;their
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,2,2,0,2,C_0|imɔ_children|s2|L her;their
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,2,2,2,0,AG|ɔmɔ_child|s1|H this;your
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,2,2,0,2,AG|ɔmɔ_child|s2|L this;your
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔmɔrhe_man|s1|H big;his;my;their
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,0,6,GAB|ɔmɔrhe_man|s2|L big;his;my;their
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ekworho_women|s1|H his;many;my;these;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ekworho_women|s2|H his;many;my;these;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔkworho_woman|s1|H big;his;my;that;this
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔkworho_woman|s2|H big;his;my;that;this
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,11,11,11,0,GAB|owa_house|s1|H big;his;many;my;that;these;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,12,12,0,12,GAB|owa_house|s2|L big;his;many;my;that;these;this;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,10,10,10,0,GAB|emɔ_children|s1|H fat;his;many;my;these;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,10,10,0,10,GAB|emɔ_children|s2|L fat;his;many;my;these;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,7,7,0,7,GAB|ɔmɔ_child|s2|L big;his;my;that;this
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,7,7,7,0,GAB|ɔmɔ_child|s1|H big;his;my;that
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,13,13,13,0,GAB|urhomi_head|s1|H big;his;many;my;that;these;this;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,13,13,0,13,GAB|urhomi_head|s2|L big;his;many;my;that;these;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,9,9,0,9,GAB|obɔ_hand|s2|L big;his;many;my;these;this;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,8,8,8,0,GAB|obɔ_hand|s1|H big;his;my;that;these;this;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,12,12,0,12,GAB|agwa_dog|s2|L big;his;many;my;that;these;this;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,9,9,9,0,GAB|agwa_dog|s1|H big;his;my;that;these;this;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,10,10,0,10,GAB|erɔ_knife|s1|L big;his;many;my;these;this;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,8,8,0,8,GAB|erɔ_knife|s2|L big;his;many;my;these;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,8,8,0,8,GAB|amɛ_water|s1|L little;many;my;that;these;this;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,9,9,0,9,GAB|amɛ_water|s2|L his;large;little;many;my;these;this;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,10,10,10,0,GAB|eranmi_meat|s1|H big;fat;his;many;my;that;these;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,11,11,0,11,GAB|eranmi_meat|s2|L big;fat;his;many;my;that;these;this;those
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,6,6,0,6,GAB|ekɛ_sand|s1|L big;his;many;my
+B_screen,C multiple triggers details,Supported only under restrictive assumptions,1,1,3,3,0,3,GAB|ekɛ_sand|s2|L big;my;those
+B_screen,C multiple families,Supported only under restrictive assumptions,3,14,137,239,101,138,all
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,7,7,0,7,C_0|ɔmɔrhe_man|s2|L short;tall;that;these;this;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,3,3,3,0,C_0|ɔmɔrhe_man|s1|H short;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,3,3,3,0,C_0|erha_tree|s1|H big;that;this
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,0,5,C_0|erha_tree|s2|L big;that;this
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,2,2,2,0,AG|ɔmɔ_child|s1|H this;your
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,2,2,0,2,AG|ɔmɔ_child|s2|L this;your
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔmɔrhe_man|s1|H big;his;my;their
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,6,6,0,6,GAB|ɔmɔrhe_man|s2|L big;his;my;their
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ekworho_women|s1|H his;many;my;these;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ekworho_women|s2|H his;many;my;these;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔkworho_woman|s1|H big;his;my;that;this
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,5,5,5,0,GAB|ɔkworho_woman|s2|H big;his;my;that;this
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,11,11,11,0,GAB|owa_house|s1|H big;his;many;my;that;these;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,12,12,0,12,GAB|owa_house|s2|L big;his;many;my;that;these;this;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,10,10,10,0,GAB|emɔ_children|s1|H fat;his;many;my;these;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,10,10,0,10,GAB|emɔ_children|s2|L fat;his;many;my;these;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,7,7,0,7,GAB|ɔmɔ_child|s2|L big;his;my;that;this
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,7,7,7,0,GAB|ɔmɔ_child|s1|H big;his;my;that
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,13,13,13,0,GAB|urhomi_head|s1|H big;his;many;my;that;these;this;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,13,13,0,13,GAB|urhomi_head|s2|L big;his;many;my;that;these;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,9,9,0,9,GAB|obɔ_hand|s2|L big;his;many;my;these;this;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,8,8,8,0,GAB|obɔ_hand|s1|H big;his;my;that;these;this;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,12,12,0,12,GAB|agwa_dog|s2|L big;his;many;my;that;these;this;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,9,9,9,0,GAB|agwa_dog|s1|H big;his;my;that;these;this;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,10,10,0,10,GAB|erɔ_knife|s1|L big;his;many;my;these;this;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,8,8,0,8,GAB|erɔ_knife|s2|L big;his;many;my;these;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,8,8,0,8,GAB|amɛ_water|s1|L little;many;my;that;these;this;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,9,9,0,9,GAB|amɛ_water|s2|L his;large;little;many;my;these;this;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,10,10,10,0,GAB|eranmi_meat|s1|H big;fat;his;many;my;that;these;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,11,11,0,11,GAB|eranmi_meat|s2|L big;fat;his;many;my;that;these;this;those
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,6,6,0,6,GAB|ekɛ_sand|s1|L big;his;many;my
+B_screen,C multiple families details,Supported only under restrictive assumptions,1,1,3,3,0,3,GAB|ekɛ_sand|s2|L big;my;those
+B_screen,positive control,Weakly supported / highly confounded,1,17,17,17,15,2,AG|s1|cit
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|cit
+B_screen,positive control,Weakly supported / highly confounded,1,11,11,11,7,4,GAB|s1|cit
+B_screen,positive control,Weakly supported / highly confounded,1,24,24,24,2,22,AG|s2|cit
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|cit
+B_screen,positive control,Weakly supported / highly confounded,1,6,6,6,2,4,GAB|s2|cit
+B_screen,positive control,Not identifiable with current data,1,9,9,9,0,9,AG|s3|cit
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|cit
+B_screen,positive control,Not identifiable with current data,1,4,4,4,0,4,GAB|s3|cit
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|cit
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|cit
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|cit
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|num_nine
+B_screen,positive control,Not identifiable with current data,1,1,1,1,1,0,C_0|s1|num_nine
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|num_nine
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|num_nine
+B_screen,positive control,Not identifiable with current data,1,1,1,1,0,1,C_0|s2|num_nine
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|num_nine
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|num_nine
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|num_nine
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s3|num_nine
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|num_nine
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|num_nine
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|num_nine
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|num_ten
+B_screen,positive control,Not identifiable with current data,1,1,1,1,1,0,C_0|s1|num_ten
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|num_ten
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|num_ten
+B_screen,positive control,Not identifiable with current data,1,1,1,1,0,1,C_0|s2|num_ten
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|num_ten
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|num_ten
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|num_ten
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s3|num_ten
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|num_ten
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|num_ten
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|num_ten
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|numeral_unspecified_adjudicated
+B_screen,positive control,Not identifiable with current data,1,1,1,1,1,0,C_0|s1|numeral_unspecified_adjudicated
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|numeral_unspecified_adjudicated
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|numeral_unspecified_adjudicated
+B_screen,positive control,Not identifiable with current data,1,1,1,1,0,1,C_0|s2|numeral_unspecified_adjudicated
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|numeral_unspecified_adjudicated
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|numeral_unspecified_adjudicated
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|numeral_unspecified_adjudicated
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s3|numeral_unspecified_adjudicated
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|numeral_unspecified_adjudicated
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|numeral_unspecified_adjudicated
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|numeral_unspecified_adjudicated
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|one
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|one
+B_screen,positive control,Not identifiable with current data,1,5,5,5,5,0,GAB|s1|one
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|one
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|one
+B_screen,positive control,Weakly supported / highly confounded,1,6,6,6,1,5,GAB|s2|one
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|one
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|one
+B_screen,positive control,Not identifiable with current data,1,3,3,3,0,3,GAB|s3|one
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|one
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|one
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|one
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|the
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|the
+B_screen,positive control,Weakly supported / highly confounded,1,13,29,29,20,9,GAB|s1|the
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|the
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|the
+B_screen,positive control,Weakly supported / highly confounded,1,13,23,23,5,18,GAB|s2|the
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|the
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|the
+B_screen,positive control,Not identifiable with current data,1,6,12,12,0,12,GAB|s3|the
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|the
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|the
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|the
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s1|two
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|two
+B_screen,positive control,Weakly supported / highly confounded,1,8,8,8,5,3,GAB|s1|two
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s2|two
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|two
+B_screen,positive control,Weakly supported / highly confounded,1,7,7,7,1,6,GAB|s2|two
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s3|two
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s3|two
+B_screen,positive control,Not identifiable with current data,1,2,2,2,0,2,GAB|s3|two
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,AG|s4|two
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,C_0|s4|two
+B_screen,positive control,Not identifiable with current data,0,0,0,0,0,0,GAB|s4|two
+GAB_C,D strict cell,Supported only under restrictive assumptions,1,3,4,4,2,2,GAB|s2|my|une093_02|s1:H;s3:L
+GAB_C,D strict cell,Supported only under restrictive assumptions,1,2,2,2,1,1,GAB|s1|big|une093_02|s2:L;s3:L
+GAB_C,D strict cell,Supported only under restrictive assumptions,1,2,2,2,1,1,GAB|s2|big|une093_02|s1:H;s3:L
+GAB_C,D strict cell,Supported only under restrictive assumptions,1,3,3,3,1,2,GAB|s1|these|une093_06|s2:L
+GAB_C,D strict cell,Supported only under restrictive assumptions,1,3,3,3,1,2,GAB|s1|those|une093_06|s2:L
+GAB_C,D strict cell,Supported only under restrictive assumptions,1,3,6,6,2,4,GAB|s1|my|une093_06|s2:L
+GAB_C,D strict cell,Supported only under restrictive assumptions,1,2,4,4,2,2,GAB|s1|his|une093_06|s2:L
+GAB_C,D strict cell,Supported only under restrictive assumptions,1,2,4,4,2,2,GAB|s1|big|une093_06|s2:L
+C,D strict cell,Supported only under restrictive assumptions,1,2,2,2,1,1,C_0|s2|my|une009_02|s1:H;s3:L
+C,D strict cell,Supported only under restrictive assumptions,1,2,6,6,4,2,C_0|s2|your|une009_02|s1:H;s3:L
+C,D strict cell,Supported only under restrictive assumptions,1,2,3,3,1,2,C_0|s2|her|une009_02|s1:H;s3:L
+C,D strict cell,Supported only under restrictive assumptions,1,2,2,2,1,1,AG|s2|this|une034|s1:H;s3:L
+C,D strict cell,Supported only under restrictive assumptions,1,3,4,4,2,2,GAB|s2|my|une093_02|s1:H;s3:L
+C,D strict cell,Supported only under restrictive assumptions,1,2,2,2,1,1,GAB|s1|big|une093_02|s2:L;s3:L
+C,D strict cell,Supported only under restrictive assumptions,1,2,2,2,1,1,GAB|s2|big|une093_02|s1:H;s3:L
+C,D strict cell,Supported only under restrictive assumptions,1,3,3,3,1,2,GAB|s1|these|une093_06|s2:L
+C,D strict cell,Supported only under restrictive assumptions,1,3,3,3,1,2,GAB|s1|those|une093_06|s2:L
+C,D strict cell,Supported only under restrictive assumptions,1,3,6,6,2,4,GAB|s1|my|une093_06|s2:L
+C,D strict cell,Supported only under restrictive assumptions,1,2,4,4,2,2,GAB|s1|his|une093_06|s2:L
+C,D strict cell,Supported only under restrictive assumptions,1,2,4,4,2,2,GAB|s1|big|une093_06|s2:L
+B,D strict cell,Supported only under restrictive assumptions,1,2,2,2,1,1,C_0|s2|my|une009_02|s1:H;s3:L
+B,D strict cell,Supported only under restrictive assumptions,1,2,6,6,4,2,C_0|s2|your|une009_02|s1:H;s3:L
+B,D strict cell,Supported only under restrictive assumptions,1,2,3,3,1,2,C_0|s2|her|une009_02|s1:H;s3:L
+B,D strict cell,Supported only under restrictive assumptions,1,2,2,2,1,1,AG|s2|this|une034|s1:H;s3:L
+B,D strict cell,Supported only under restrictive assumptions,1,3,4,4,2,2,GAB|s2|my|une093_02|s1:H;s3:L
+B,D strict cell,Supported only under restrictive assumptions,1,2,2,2,1,1,GAB|s1|big|une093_02|s2:L;s3:L
+B,D strict cell,Supported only under restrictive assumptions,1,2,2,2,1,1,GAB|s2|big|une093_02|s1:H;s3:L
+B,D strict cell,Supported only under restrictive assumptions,1,3,3,3,1,2,GAB|s1|these|une093_06|s2:L
+B,D strict cell,Supported only under restrictive assumptions,1,3,3,3,1,2,GAB|s1|those|une093_06|s2:L
+B,D strict cell,Supported only under restrictive assumptions,1,3,6,6,2,4,GAB|s1|my|une093_06|s2:L
+B,D strict cell,Supported only under restrictive assumptions,1,2,4,4,2,2,GAB|s1|his|une093_06|s2:L
+B,D strict cell,Supported only under restrictive assumptions,1,2,4,4,2,2,GAB|s1|big|une093_06|s2:L
+applied_S12,D strict cell,Supported only under restrictive assumptions,1,2,2,2,1,1,C_0|s2|my|une009_02|s1:H;s3:L
+applied_S12,D strict cell,Supported only under restrictive assumptions,1,2,6,6,4,2,C_0|s2|your|une009_02|s1:H;s3:L
+applied_S12,D strict cell,Supported only under restrictive assumptions,1,2,3,3,1,2,C_0|s2|her|une009_02|s1:H;s3:L
+applied_S12,D strict cell,Supported only under restrictive assumptions,1,2,2,2,1,1,AG|s2|this|une034|s1:H;s3:L
+applied_S12,D strict cell,Supported only under restrictive assumptions,1,3,4,4,2,2,GAB|s2|my|une093_02|s1:H;s3:L
+applied_S12,D strict cell,Supported only under restrictive assumptions,1,3,3,3,2,1,GAB|s2|his|une093_02|s1:H;s3:L
+applied_S12,D strict cell,Supported only under restrictive assumptions,1,2,2,2,1,1,GAB|s1|big|une093_02|s2:L;s3:L
+applied_S12,D strict cell,Supported only under restrictive assumptions,1,2,2,2,1,1,GAB|s2|big|une093_02|s1:H;s3:L
+applied_S12,D strict cell,Supported only under restrictive assumptions,1,3,3,3,1,2,GAB|s1|these|une093_06|s2:L
+applied_S12,D strict cell,Supported only under restrictive assumptions,1,3,3,3,1,2,GAB|s1|those|une093_06|s2:L
+applied_S12,D strict cell,Supported only under restrictive assumptions,1,3,6,6,2,4,GAB|s1|my|une093_06|s2:L
+applied_S12,D strict cell,Supported only under restrictive assumptions,1,3,5,5,2,3,GAB|s1|his|une093_06|s2:L
+applied_S12,D strict cell,Supported only under restrictive assumptions,1,2,4,4,2,2,GAB|s1|big|une093_06|s2:L
+C_screen,control overlap,Not identifiable with current data,1,1,2,2,2,0,AG|s1|cit
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,AG|s1|cit
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|cit
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|cit
+C_screen,control overlap,Weakly supported / highly confounded,1,10,97,97,70,27,GAB|s1|cit
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|cit
+C_screen,control overlap,Weakly supported / highly confounded,1,16,34,34,5,29,AG|s2|cit
+C_screen,control overlap strict,Not identifiable with current data,1,1,2,2,0,2,AG|s2|cit
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|cit
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|cit
+C_screen,control overlap,Weakly supported / highly confounded,1,5,51,51,6,45,GAB|s2|cit
+C_screen,control overlap strict,Not identifiable with current data,1,2,10,10,0,10,GAB|s2|cit
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,AG|s1|num_nine
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,AG|s1|num_nine
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|num_nine
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|num_nine
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|num_nine
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|num_nine
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,AG|s2|num_nine
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,AG|s2|num_nine
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|num_nine
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|num_nine
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|num_nine
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|num_nine
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,AG|s1|num_ten
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,AG|s1|num_ten
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|num_ten
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|num_ten
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|num_ten
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|num_ten
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,AG|s2|num_ten
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,AG|s2|num_ten
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|num_ten
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|num_ten
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|num_ten
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|num_ten
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,AG|s1|numeral_unspecified_adjudicated
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,AG|s1|numeral_unspecified_adjudicated
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|numeral_unspecified_adjudicated
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|numeral_unspecified_adjudicated
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|numeral_unspecified_adjudicated
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|numeral_unspecified_adjudicated
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,AG|s2|numeral_unspecified_adjudicated
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,AG|s2|numeral_unspecified_adjudicated
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|numeral_unspecified_adjudicated
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|numeral_unspecified_adjudicated
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|numeral_unspecified_adjudicated
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,GAB|s2|numeral_unspecified_adjudicated
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,AG|s1|one
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,AG|s1|one
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|one
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|one
+C_screen,control overlap,Not identifiable with current data,1,5,46,46,46,0,GAB|s1|one
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|one
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,AG|s2|one
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,AG|s2|one
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|one
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|one
+C_screen,control overlap,Weakly supported / highly confounded,1,6,63,63,6,57,GAB|s2|one
+C_screen,control overlap strict,Not identifiable with current data,1,2,10,10,0,10,GAB|s2|one
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,AG|s1|the
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,AG|s1|the
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|the
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|the
+C_screen,control overlap,Weakly supported / highly confounded,1,12,128,128,96,32,GAB|s1|the
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|the
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,AG|s2|the
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,AG|s2|the
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|the
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|the
+C_screen,control overlap,Weakly supported / highly confounded,1,12,125,125,14,111,GAB|s2|the
+C_screen,control overlap strict,Not identifiable with current data,1,4,32,32,0,32,GAB|s2|the
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,AG|s1|two
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,AG|s1|two
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|two
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,C_0|s1|two
+C_screen,control overlap,Weakly supported / highly confounded,1,7,70,70,52,18,GAB|s1|two
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,GAB|s1|two
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,AG|s2|two
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,AG|s2|two
+C_screen,control overlap,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|two
+C_screen,control overlap strict,Not identifiable with current data,0,0,0,0,0,0,C_0|s2|two
+C_screen,control overlap,Weakly supported / highly confounded,1,7,75,75,6,69,GAB|s2|two
+C_screen,control overlap strict,Not identifiable with current data,1,2,14,14,0,14,GAB|s2|two
