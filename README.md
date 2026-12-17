@@ -7,7 +7,7 @@ Lateef Adeleke · LING 414, Statistical Methods in Linguistics · University of 
 
 This project asks whether vowels with lexical H and L origins differ in mean fundamental frequency (F0) when a modifier assigns grammatical H, and whether that difference varies between first and second syllables. The primary analysis uses 220 vowels from 125 word tokens and 15 lexical items produced by one speaker (GAB). The outcome is the mean F0 over the central 20–80% of each vowel, converted to semitones relative to 1 Hz.
 
-**Data access.** The [220-row extract](data/processed/annotated_GAB_220.csv) is authorized for the course instructor only. Do not redistribute it. The original recordings, TextGrids, complete 725-vowel dataset and individual review records remain outside the repository.
+**Data access.** The [220-row extract](data/processed/annotated_GAB_220.csv) is authorized. The original recordings, TextGrids, complete 725-vowel dataset and individual review records remain outside the repository.
 
 ## Quick start
 
