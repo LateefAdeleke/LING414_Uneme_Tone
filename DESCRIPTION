@@ -1,0 +1,16 @@
+Package: unemeTone
+Type: Project
+Title: Hierarchical Modeling of Grammatical H-Tone Overwriting in Uneme
+Version: 1.0.0
+Author: Lateef Adeleke
+Description: R dependencies for the LING 414 mixed-effects analyses,
+    diagnostic checks and sensitivity analyses. Versions record the
+    original research environment. This is a script-based project.
+Depends: R (== 4.6.1)
+Imports:
+    emmeans (== 2.0.5),
+    ggplot2 (== 4.0.5),
+    lme4 (== 2.1-0),
+    lmerTest (== 3.2-1),
+    Matrix (== 1.7-5)
+Encoding: UTF-8
